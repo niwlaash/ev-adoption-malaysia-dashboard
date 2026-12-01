@@ -48,7 +48,7 @@
     "ev_to_charger_ratio": 41.3,
     "netr_target": 10000,
     "netr_progress": 25.0,
-    "last_updated": "2026-11-17 11:55:17"
+    "last_updated": "2026-12-01 13:36:06"
   },
   "milestones": {
     "2022": "Budget 2022 Duty-Free CBU Exemption takes effect; EV registrations cross 3,000.",
@@ -2930,12 +2930,12 @@
           "share": 30.4
         },
         {
-          "make": "Chery",
+          "make": "Tesla",
           "count": 6,
           "share": 6.5
         },
         {
-          "make": "Tesla",
+          "make": "Chery",
           "count": 6,
           "share": 6.5
         },
@@ -3319,12 +3319,12 @@
           "share": 26.9
         },
         {
-          "make": "Tesla",
+          "make": "Leapmotor",
           "count": 3,
           "share": 5.8
         },
         {
-          "make": "Leapmotor",
+          "make": "Tesla",
           "count": 3,
           "share": 5.8
         },
