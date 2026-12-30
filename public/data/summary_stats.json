@@ -48,7 +48,7 @@
     "ev_to_charger_ratio": 49.8,
     "netr_target": 10000,
     "netr_progress": 29.1,
-    "last_updated": "2026-12-30 09:26:47"
+    "last_updated": "2026-12-30 01:33:15"
   },
   "milestones": {
     "2022": "Budget 2022 Duty-Free CBU Exemption takes effect; EV registrations cross 3,000.",
@@ -4603,7 +4603,7 @@
     }
   ],
   "pipeline_health": {
-    "started_utc": "2026-12-30 01:20:29",
+    "started_utc": "2026-12-30 01:30:57",
     "force_refresh": true,
     "datasets": {
       "2022": {
