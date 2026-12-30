@@ -23,3 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 data_pipeline/ocm_cache/
+
+# Bytecode from running the sync pipeline locally.
+__pycache__/
+
+# Scratch files from atomic writes (parquet/json/cache) if a run is interrupted.
+*.tmp

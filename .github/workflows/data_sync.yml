@@ -2,14 +2,55 @@ name: Monthly Data Sync
 
 on:
   schedule:
-    - cron: '0 0 1 * *' # Run at 00:00 on the 1st of every month
-  workflow_dispatch: # Allow manual trigger
+    # Run at 00:00 on the 1st of every month. GitHub occasionally delays scheduled
+    # workflows during peak load; re-run manually from the Actions tab if a month is
+    # missed. The job is idempotent, so a manual re-run is always safe.
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: 'Re-download upstream DOSM parquet instead of using committed files'
+        type: boolean
+        default: true
+      ocm_full_refetch:
+        description: 'Re-download every OCM POI file even when a cached copy exists'
+        type: boolean
+        default: true
+      allow_partial:
+        description: 'EMERGENCY ONLY: publish even if charging data is unavailable'
+        type: boolean
+        default: false
+      allow_stale_fallback:
+        description: 'EMERGENCY ONLY: republish the committed snapshot if upstream is unreachable'
+        type: boolean
+        default: false
+
+# Never let two syncs push to main at the same time.
+concurrency:
+  group: monthly-data-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write # Needed to push changes back to the repo
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write # Needed to push changes back to the repo
+    timeout-minutes: 60
+
+    env:
+      # An empty input (scheduled run) falls back to the safe default.
+      FORCE_REFRESH: ${{ github.event.inputs.force_refresh || 'true' }}
+      OCM_FULL_REFETCH: ${{ github.event.inputs.ocm_full_refetch || 'true' }}
+      ALLOW_PARTIAL: ${{ github.event.inputs.allow_partial || 'false' }}
+      # Off by default. Re-publishing the committed snapshot when upstream is
+      # unreachable is what kept the dashboard frozen on April 2026 data for seven
+      # months while the job reported success. A sync must go red instead, and an
+      # operator can opt in explicitly via workflow_dispatch above.
+      ALLOW_STALE_FALLBACK: ${{ github.event.inputs.allow_stale_fallback || 'false' }}
+      MAX_STALE_DAYS: '120'
+      ROW_DROP_TOLERANCE_PCT: '20'
+      OCM_MAX_FAILURE_PCT: '10'
 
     steps:
       - name: Checkout Repository
@@ -26,12 +67,126 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r data_pipeline/requirements.txt
 
+      - name: Compute OCM cache bucket
+        id: ocm-bucket
+        run: echo "day=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
+      # Keyed by day, not month: actions/cache only stores a branch when the key
+      # misses, so a month-wide key would restore but never re-save, leaving every
+      # run inside the month on a progressively staler cache.
+      - name: Restore OCM POI cache
+        uses: actions/cache@v4
+        with:
+          path: data_pipeline/ocm_cache
+          key: ocm-my-${{ steps.ocm-bucket.outputs.day }}
+          restore-keys: ocm-my-
+
       - name: Run Sync Script
         run: python data_pipeline/sync_data.py
+
+      # Defence in depth: the script already gates itself, but the published artefact
+      # is re-checked before anything is committed.
+      - name: Verify Published Data
+        run: |
+          python - <<'PY'
+          import json, os, sys
+
+          with open('public/data/summary_stats.json', encoding='utf-8') as f:
+              data = json.load(f)
+
+          stats = data['stats']
+          health = data.get('pipeline_health', {})
+          errors = health.get('errors', [])
+          problems = []
+
+          if errors:
+              problems.append(f"pipeline_health.errors is non-empty: {errors}")
+          if int(stats.get('total_dc_bays', 0)) <= 0:
+              problems.append(f"total_dc_bays is {stats.get('total_dc_bays')}; Malaysia has DC fast chargers")
+          if int(stats.get('total_ac_bays', 0)) <= 0:
+              problems.append(f"total_ac_bays is {stats.get('total_ac_bays')}")
+          if int(stats.get('total_evs_cumulative', 0)) <= 0:
+              problems.append("total_evs_cumulative is zero")
+          for section in ('quarterly_trends', 'top_makes', 'state_table', 'charging_infra'):
+              if not data.get(section):
+                  problems.append(f"section '{section}' is missing or empty")
+          if not (data.get('quarterly_trends') or {}).get('all'):
+              problems.append("quarterly_trends.all is empty; the main timeline chart would render nothing")
+          if not data.get('state_table'):
+              problems.append("state_table has no rows")
+          datasets = health.get('datasets') or {}
+          if not datasets:
+              problems.append("pipeline_health.datasets is empty; no dataset was recorded")
+          # Mirror sync_data._env_flag truthiness exactly, otherwise Verify can
+          # contradict the script that deliberately accepted a stale fallback.
+          stale_ok = (os.environ.get('ALLOW_STALE_FALLBACK') or '').strip().lower() in (
+              '1', 'true', 'yes', 'on')
+          # Only a run that asked for live data is expected to have it; a deliberate
+          # FORCE_REFRESH=false replay of committed snapshots must not fail here.
+          frozen = sorted(n for n, ds in datasets.items() if ds.get('source') != 'upstream')
+          if health.get('force_refresh') and not stale_ok and frozen:
+              problems.append(f"datasets not refreshed upstream: {frozen}")
+
+          if problems:
+              print("Published data failed verification:")
+              for p in problems:
+                  print("  -", p)
+              sys.exit(1)
+
+          lines = [
+              "## Data Sync Summary",
+              "",
+              f"- Last updated: **{stats['last_updated']}**",
+              f"- Cumulative registered EVs: **{stats['total_evs_cumulative']:,}**",
+              f"- Charging bays: **{stats['charging_bays']:,}** "
+              f"(AC {stats['total_ac_bays']:,} / DC {stats['total_dc_bays']:,})",
+              f"- Charging data source: **{health.get('charging', {}).get('source', 'unknown')}**",
+          ]
+          # An operator-visible tripwire: this commit did NOT contain fresh data.
+          if frozen:
+              lines += [
+                  "",
+                  f"> [!WARNING]",
+                  f"> **Not refreshed upstream:** {', '.join(frozen)} were published from "
+                  "the snapshot already in this repo. The dashboard may be stale.",
+              ]
+          lines += [
+              "",
+              "| Dataset | Rows | Newest | Source |",
+              "| --- | --- | --- | --- |",
+          ]
+          for name, ds in (health.get('datasets') or {}).items():
+              lines.append(
+                  f"| {name} | {ds['rows']:,} | {ds['max_date']} | {ds['source']} |"
+              )
+          warnings = health.get('warnings') or []
+          if warnings:
+              lines += ["", "### Warnings", ""] + [f"- {w}" for w in warnings]
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'w', encoding='utf-8') as f:
+              f.write("\n".join(lines) + "\n")
+          print("Published data verified.")
+          PY
+        env:
+          PYTHONUNBUFFERED: '1'
 
       - name: Commit and Push Changes
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          # Never commit scratch files left behind by an interrupted write.
+          rm -f public/data/*.tmp data_pipeline/ocm_cache/*.tmp
           git add public/data/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: automated data sync $(date +%F)" && git push)
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            # This job's concurrency group only serialises syncs against each other, not
+            # against ordinary pushes to main. Rebase first so a long refresh does not
+            # lose the whole run to a non-fast-forward reject.
+            FROZEN_SUFFIX=""
+            if grep -q '"source": "committed_snapshot"' public/data/summary_stats.json; then
+              FROZEN_SUFFIX=" [stale]"
+            fi
+            git commit -m "chore: automated data sync $(date +%F)${FROZEN_SUFFIX}"
+            git -c pull.rebase=true pull --rebase origin "${GITHUB_REF}"
+            git push
+          fi

@@ -1,27 +1,27 @@
 {
   "stats": {
-    "total_evs_cumulative": 103515,
-    "total_hybrids_cumulative": 106706,
-    "total_tiv_cumulative": 3573959,
-    "ev_share_tiv_cumulative": 2.9,
+    "total_evs_cumulative": 144960,
+    "total_hybrids_cumulative": 144262,
+    "total_tiv_cumulative": 4092141,
+    "ev_share_tiv_cumulative": 3.54,
     "annual": {
       "2022": {
-        "total_cars": 744752,
-        "ev_total": 3128,
+        "total_cars": 744762,
+        "ev_total": 3129,
         "hybrid_total": 15377,
         "ev_share_tiv": 0.42,
         "yoy_growth": 100.0
       },
       "2023": {
-        "total_cars": 832329,
+        "total_cars": 832347,
         "ev_total": 13301,
         "hybrid_total": 22215,
         "ev_share_tiv": 1.6,
-        "yoy_growth": 325.2
+        "yoy_growth": 325.1
       },
       "2024": {
-        "total_cars": 856237,
-        "ev_total": 21788,
+        "total_cars": 856292,
+        "ev_total": 21789,
         "hybrid_total": 24526,
         "ev_share_tiv": 2.54,
         "yoy_growth": 63.8
@@ -34,21 +34,21 @@
         "yoy_growth": 105.7
       },
       "2026": {
-        "total_cars": 270314,
-        "ev_total": 20485,
-        "hybrid_total": 13398,
-        "ev_share_tiv": 7.58,
-        "yoy_growth": 110.8
+        "total_cars": 788413,
+        "ev_total": 61928,
+        "hybrid_total": 50954,
+        "ev_share_tiv": 7.85,
+        "yoy_growth": 68.8
       }
     },
-    "charging_bays": 2504,
-    "charging_stations": 818,
-    "total_ac_bays": 2464,
-    "total_dc_bays": 0,
-    "ev_to_charger_ratio": 41.3,
+    "charging_bays": 2910,
+    "charging_stations": 939,
+    "total_ac_bays": 1571,
+    "total_dc_bays": 1297,
+    "ev_to_charger_ratio": 49.8,
     "netr_target": 10000,
-    "netr_progress": 25.0,
-    "last_updated": "2026-12-01 13:36:06"
+    "netr_progress": 29.1,
+    "last_updated": "2026-12-30 09:26:47"
   },
   "milestones": {
     "2022": "Budget 2022 Duty-Free CBU Exemption takes effect; EV registrations cross 3,000.",
@@ -164,9 +164,21 @@
       },
       {
         "period": "2026Q2",
-        "bev": 9272,
-        "hybrid": 4942,
-        "total_ev": 14214
+        "bev": 25726,
+        "hybrid": 15695,
+        "total_ev": 41421
+      },
+      {
+        "period": "2026Q3",
+        "bev": 25165,
+        "hybrid": 16042,
+        "total_ev": 41207
+      },
+      {
+        "period": "2026Q4",
+        "bev": 11655,
+        "hybrid": 10762,
+        "total_ev": 22417
       }
     ],
     "2022": [
@@ -282,9 +294,21 @@
       },
       {
         "period": "2026Q2",
-        "bev": 9272,
-        "hybrid": 4942,
-        "total_ev": 14214
+        "bev": 25726,
+        "hybrid": 15695,
+        "total_ev": 41421
+      },
+      {
+        "period": "2026Q3",
+        "bev": 25165,
+        "hybrid": 16042,
+        "total_ev": 41207
+      },
+      {
+        "period": "2026Q4",
+        "bev": 11655,
+        "hybrid": 10762,
+        "total_ev": 22417
       }
     ],
     "by_region": {
@@ -357,9 +381,9 @@
         },
         {
           "period": "2024Q4",
-          "bev": 999,
+          "bev": 1000,
           "hybrid": 877,
-          "total_ev": 1876
+          "total_ev": 1877
         },
         {
           "period": "2025Q1",
@@ -393,9 +417,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 549,
-          "hybrid": 703,
-          "total_ev": 1252
+          "bev": 1684,
+          "hybrid": 1556,
+          "total_ev": 3240
+        },
+        {
+          "period": "2026Q3",
+          "bev": 1856,
+          "hybrid": 1372,
+          "total_ev": 3228
+        },
+        {
+          "period": "2026Q4",
+          "bev": 649,
+          "hybrid": 889,
+          "total_ev": 1538
         }
       ],
       "Northern": [
@@ -503,17 +539,29 @@
         },
         {
           "period": "2026Q2",
-          "bev": 162,
-          "hybrid": 96,
-          "total_ev": 258
+          "bev": 411,
+          "hybrid": 321,
+          "total_ev": 732
+        },
+        {
+          "period": "2026Q3",
+          "bev": 425,
+          "hybrid": 318,
+          "total_ev": 743
+        },
+        {
+          "period": "2026Q4",
+          "bev": 178,
+          "hybrid": 247,
+          "total_ev": 425
         }
       ],
       "Southern": [
         {
           "period": "2022Q1",
-          "bev": 5,
+          "bev": 6,
           "hybrid": 63,
-          "total_ev": 68
+          "total_ev": 69
         },
         {
           "period": "2022Q2",
@@ -613,9 +661,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 169,
-          "hybrid": 154,
-          "total_ev": 323
+          "bev": 489,
+          "hybrid": 475,
+          "total_ev": 964
+        },
+        {
+          "period": "2026Q3",
+          "bev": 583,
+          "hybrid": 520,
+          "total_ev": 1103
+        },
+        {
+          "period": "2026Q4",
+          "bev": 207,
+          "hybrid": 354,
+          "total_ev": 561
         }
       ],
       "East Coast": [
@@ -723,9 +783,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 61,
-          "hybrid": 39,
-          "total_ev": 100
+          "bev": 157,
+          "hybrid": 131,
+          "total_ev": 288
+        },
+        {
+          "period": "2026Q3",
+          "bev": 140,
+          "hybrid": 157,
+          "total_ev": 297
+        },
+        {
+          "period": "2026Q4",
+          "bev": 62,
+          "hybrid": 88,
+          "total_ev": 150
         }
       ],
       "Borneo": [
@@ -833,123 +905,25 @@
         },
         {
           "period": "2026Q2",
-          "bev": 63,
-          "hybrid": 49,
-          "total_ev": 112
+          "bev": 211,
+          "hybrid": 132,
+          "total_ev": 343
+        },
+        {
+          "period": "2026Q3",
+          "bev": 238,
+          "hybrid": 153,
+          "total_ev": 391
+        },
+        {
+          "period": "2026Q4",
+          "bev": 114,
+          "hybrid": 133,
+          "total_ev": 247
         }
       ]
     },
     "by_state": {
-      "Terengganu": [
-        {
-          "period": "2022Q1",
-          "bev": 0,
-          "hybrid": 2,
-          "total_ev": 2
-        },
-        {
-          "period": "2022Q2",
-          "bev": 0,
-          "hybrid": 6,
-          "total_ev": 6
-        },
-        {
-          "period": "2022Q3",
-          "bev": 2,
-          "hybrid": 14,
-          "total_ev": 16
-        },
-        {
-          "period": "2022Q4",
-          "bev": 1,
-          "hybrid": 5,
-          "total_ev": 6
-        },
-        {
-          "period": "2023Q1",
-          "bev": 2,
-          "hybrid": 16,
-          "total_ev": 18
-        },
-        {
-          "period": "2023Q2",
-          "bev": 0,
-          "hybrid": 12,
-          "total_ev": 12
-        },
-        {
-          "period": "2023Q3",
-          "bev": 1,
-          "hybrid": 9,
-          "total_ev": 10
-        },
-        {
-          "period": "2023Q4",
-          "bev": 3,
-          "hybrid": 17,
-          "total_ev": 20
-        },
-        {
-          "period": "2024Q1",
-          "bev": 1,
-          "hybrid": 18,
-          "total_ev": 19
-        },
-        {
-          "period": "2024Q2",
-          "bev": 4,
-          "hybrid": 15,
-          "total_ev": 19
-        },
-        {
-          "period": "2024Q3",
-          "bev": 4,
-          "hybrid": 9,
-          "total_ev": 13
-        },
-        {
-          "period": "2024Q4",
-          "bev": 7,
-          "hybrid": 16,
-          "total_ev": 23
-        },
-        {
-          "period": "2025Q1",
-          "bev": 9,
-          "hybrid": 15,
-          "total_ev": 24
-        },
-        {
-          "period": "2025Q2",
-          "bev": 8,
-          "hybrid": 18,
-          "total_ev": 26
-        },
-        {
-          "period": "2025Q3",
-          "bev": 10,
-          "hybrid": 19,
-          "total_ev": 29
-        },
-        {
-          "period": "2025Q4",
-          "bev": 31,
-          "hybrid": 20,
-          "total_ev": 51
-        },
-        {
-          "period": "2026Q1",
-          "bev": 18,
-          "hybrid": 13,
-          "total_ev": 31
-        },
-        {
-          "period": "2026Q2",
-          "bev": 8,
-          "hybrid": 9,
-          "total_ev": 17
-        }
-      ],
       "Johor": [
         {
           "period": "2022Q1",
@@ -1055,9 +1029,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 118,
-          "hybrid": 117,
-          "total_ev": 235
+          "bev": 351,
+          "hybrid": 348,
+          "total_ev": 699
+        },
+        {
+          "period": "2026Q3",
+          "bev": 443,
+          "hybrid": 376,
+          "total_ev": 819
+        },
+        {
+          "period": "2026Q4",
+          "bev": 151,
+          "hybrid": 266,
+          "total_ev": 417
         }
       ],
       "Kedah": [
@@ -1165,9 +1151,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 25,
-          "hybrid": 24,
-          "total_ev": 49
+          "bev": 53,
+          "hybrid": 72,
+          "total_ev": 125
+        },
+        {
+          "period": "2026Q3",
+          "bev": 73,
+          "hybrid": 63,
+          "total_ev": 136
+        },
+        {
+          "period": "2026Q4",
+          "bev": 50,
+          "hybrid": 54,
+          "total_ev": 104
         }
       ],
       "Kelantan": [
@@ -1275,9 +1273,21 @@
         },
         {
           "period": "2026Q2",
-          "bev": 12,
-          "hybrid": 12,
-          "total_ev": 24
+          "bev": 42,
+          "hybrid": 42,
+          "total_ev": 84
+        },
+        {
+          "period": "2026Q3",
+          "bev": 44,
+          "hybrid": 47,
+          "total_ev": 91
+        },
+        {
+          "period": "2026Q4",
+          "bev": 16,
+          "hybrid": 26,
+          "total_ev": 42
         }
       ],
       "Kuala Lumpur": [
@@ -1349,9 +1359,9 @@
         },
         {
           "period": "2024Q4",
-          "bev": 727,
+          "bev": 728,
           "hybrid": 685,
-          "total_ev": 1412
+          "total_ev": 1413
         },
         {
           "period": "2025Q1",
@@ -1385,229 +1395,339 @@
         },
         {
           "period": "2026Q2",
-          "bev": 414,
-          "hybrid": 567,
-          "total_ev": 981
+          "bev": 1249,
+          "hybrid": 1139,
+          "total_ev": 2388
+        },
+        {
+          "period": "2026Q3",
+          "bev": 1306,
+          "hybrid": 958,
+          "total_ev": 2264
+        },
+        {
+          "period": "2026Q4",
+          "bev": 464,
+          "hybrid": 638,
+          "total_ev": 1102
         }
       ],
-      "Perak": [
+      "Labuan": [
         {
           "period": "2022Q1",
-          "bev": 1,
-          "hybrid": 9,
-          "total_ev": 10
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2022Q2",
-          "bev": 6,
-          "hybrid": 18,
-          "total_ev": 24
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2022Q3",
+          "bev": 1,
+          "hybrid": 7,
+          "total_ev": 8
+        },
+        {
+          "period": "2022Q4",
+          "bev": 5,
+          "hybrid": 14,
+          "total_ev": 19
+        },
+        {
+          "period": "2023Q1",
+          "bev": 1,
+          "hybrid": 8,
+          "total_ev": 9
+        },
+        {
+          "period": "2023Q2",
+          "bev": 3,
+          "hybrid": 3,
+          "total_ev": 6
+        },
+        {
+          "period": "2023Q3",
+          "bev": 2,
+          "hybrid": 2,
+          "total_ev": 4
+        },
+        {
+          "period": "2023Q4",
+          "bev": 4,
+          "hybrid": 3,
+          "total_ev": 7
+        },
+        {
+          "period": "2024Q1",
+          "bev": 3,
+          "hybrid": 4,
+          "total_ev": 7
+        },
+        {
+          "period": "2024Q2",
+          "bev": 3,
+          "hybrid": 5,
+          "total_ev": 8
+        },
+        {
+          "period": "2024Q3",
+          "bev": 1,
+          "hybrid": 4,
+          "total_ev": 5
+        },
+        {
+          "period": "2024Q4",
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
+        }
+      ],
+      "Melaka": [
+        {
+          "period": "2022Q1",
+          "bev": 1,
+          "hybrid": 10,
+          "total_ev": 11
+        },
+        {
+          "period": "2022Q2",
+          "bev": 5,
+          "hybrid": 29,
+          "total_ev": 34
+        },
+        {
+          "period": "2022Q3",
+          "bev": 11,
+          "hybrid": 42,
+          "total_ev": 53
+        },
+        {
+          "period": "2022Q4",
+          "bev": 12,
+          "hybrid": 55,
+          "total_ev": 67
+        },
+        {
+          "period": "2023Q1",
+          "bev": 19,
+          "hybrid": 43,
+          "total_ev": 62
+        },
+        {
+          "period": "2023Q2",
+          "bev": 11,
+          "hybrid": 45,
+          "total_ev": 56
+        },
+        {
+          "period": "2023Q3",
+          "bev": 11,
+          "hybrid": 39,
+          "total_ev": 50
+        },
+        {
+          "period": "2023Q4",
+          "bev": 24,
+          "hybrid": 44,
+          "total_ev": 68
+        },
+        {
+          "period": "2024Q1",
+          "bev": 42,
+          "hybrid": 54,
+          "total_ev": 96
+        },
+        {
+          "period": "2024Q2",
+          "bev": 41,
+          "hybrid": 32,
+          "total_ev": 73
+        },
+        {
+          "period": "2024Q3",
+          "bev": 37,
+          "hybrid": 27,
+          "total_ev": 64
+        },
+        {
+          "period": "2024Q4",
+          "bev": 45,
+          "hybrid": 42,
+          "total_ev": 87
+        },
+        {
+          "period": "2025Q1",
+          "bev": 33,
+          "hybrid": 40,
+          "total_ev": 73
+        },
+        {
+          "period": "2025Q2",
+          "bev": 77,
+          "hybrid": 41,
+          "total_ev": 118
+        },
+        {
+          "period": "2025Q3",
+          "bev": 73,
+          "hybrid": 30,
+          "total_ev": 103
+        },
+        {
+          "period": "2025Q4",
+          "bev": 92,
+          "hybrid": 49,
+          "total_ev": 141
+        },
+        {
+          "period": "2026Q1",
+          "bev": 77,
+          "hybrid": 37,
+          "total_ev": 114
+        },
+        {
+          "period": "2026Q2",
+          "bev": 93,
+          "hybrid": 84,
+          "total_ev": 177
+        },
+        {
+          "period": "2026Q3",
+          "bev": 80,
+          "hybrid": 67,
+          "total_ev": 147
+        },
+        {
+          "period": "2026Q4",
+          "bev": 24,
+          "hybrid": 59,
+          "total_ev": 83
+        }
+      ],
+      "Negeri Sembilan": [
+        {
+          "period": "2022Q1",
+          "bev": 1,
+          "hybrid": 11,
+          "total_ev": 12
+        },
+        {
+          "period": "2022Q2",
+          "bev": 0,
+          "hybrid": 9,
+          "total_ev": 9
+        },
+        {
+          "period": "2022Q3",
+          "bev": 6,
+          "hybrid": 16,
+          "total_ev": 22
+        },
+        {
+          "period": "2022Q4",
+          "bev": 5,
+          "hybrid": 23,
+          "total_ev": 28
+        },
+        {
+          "period": "2023Q1",
+          "bev": 8,
+          "hybrid": 27,
+          "total_ev": 35
+        },
+        {
+          "period": "2023Q2",
+          "bev": 20,
+          "hybrid": 11,
+          "total_ev": 31
+        },
+        {
+          "period": "2023Q3",
+          "bev": 4,
+          "hybrid": 17,
+          "total_ev": 21
+        },
+        {
+          "period": "2023Q4",
+          "bev": 20,
+          "hybrid": 25,
+          "total_ev": 45
+        },
+        {
+          "period": "2024Q1",
+          "bev": 19,
+          "hybrid": 24,
+          "total_ev": 43
+        },
+        {
+          "period": "2024Q2",
+          "bev": 33,
+          "hybrid": 22,
+          "total_ev": 55
+        },
+        {
+          "period": "2024Q3",
+          "bev": 53,
+          "hybrid": 28,
+          "total_ev": 81
+        },
+        {
+          "period": "2024Q4",
+          "bev": 23,
+          "hybrid": 24,
+          "total_ev": 47
+        },
+        {
+          "period": "2025Q1",
           "bev": 24,
           "hybrid": 26,
           "total_ev": 50
         },
         {
-          "period": "2022Q4",
-          "bev": 30,
-          "hybrid": 32,
-          "total_ev": 62
-        },
-        {
-          "period": "2023Q1",
+          "period": "2025Q2",
           "bev": 26,
-          "hybrid": 50,
-          "total_ev": 76
+          "hybrid": 25,
+          "total_ev": 51
         },
         {
-          "period": "2023Q2",
-          "bev": 46,
-          "hybrid": 22,
-          "total_ev": 68
-        },
-        {
-          "period": "2023Q3",
-          "bev": 52,
-          "hybrid": 31,
-          "total_ev": 83
-        },
-        {
-          "period": "2023Q4",
-          "bev": 68,
-          "hybrid": 54,
-          "total_ev": 122
-        },
-        {
-          "period": "2024Q1",
-          "bev": 41,
-          "hybrid": 45,
-          "total_ev": 86
-        },
-        {
-          "period": "2024Q2",
-          "bev": 56,
-          "hybrid": 28,
-          "total_ev": 84
-        },
-        {
-          "period": "2024Q3",
-          "bev": 50,
-          "hybrid": 36,
-          "total_ev": 86
-        },
-        {
-          "period": "2024Q4",
-          "bev": 42,
-          "hybrid": 53,
-          "total_ev": 95
-        },
-        {
-          "period": "2025Q1",
+          "period": "2025Q3",
           "bev": 32,
+          "hybrid": 29,
+          "total_ev": 61
+        },
+        {
+          "period": "2025Q4",
+          "bev": 47,
+          "hybrid": 26,
+          "total_ev": 73
+        },
+        {
+          "period": "2026Q1",
+          "bev": 35,
+          "hybrid": 25,
+          "total_ev": 60
+        },
+        {
+          "period": "2026Q2",
+          "bev": 45,
           "hybrid": 43,
-          "total_ev": 75
+          "total_ev": 88
         },
         {
-          "period": "2025Q2",
-          "bev": 64,
-          "hybrid": 46,
-          "total_ev": 110
+          "period": "2026Q3",
+          "bev": 60,
+          "hybrid": 77,
+          "total_ev": 137
         },
         {
-          "period": "2025Q3",
-          "bev": 39,
-          "hybrid": 47,
-          "total_ev": 86
-        },
-        {
-          "period": "2025Q4",
-          "bev": 128,
-          "hybrid": 34,
-          "total_ev": 162
-        },
-        {
-          "period": "2026Q1",
-          "bev": 71,
-          "hybrid": 48,
-          "total_ev": 119
-        },
-        {
-          "period": "2026Q2",
-          "bev": 44,
-          "hybrid": 31,
-          "total_ev": 75
-        }
-      ],
-      "Penang": [
-        {
-          "period": "2022Q1",
-          "bev": 11,
-          "hybrid": 33,
-          "total_ev": 44
-        },
-        {
-          "period": "2022Q2",
-          "bev": 26,
-          "hybrid": 54,
-          "total_ev": 80
-        },
-        {
-          "period": "2022Q3",
-          "bev": 44,
-          "hybrid": 85,
-          "total_ev": 129
-        },
-        {
-          "period": "2022Q4",
-          "bev": 63,
-          "hybrid": 114,
-          "total_ev": 177
-        },
-        {
-          "period": "2023Q1",
-          "bev": 41,
-          "hybrid": 108,
-          "total_ev": 149
-        },
-        {
-          "period": "2023Q2",
-          "bev": 78,
-          "hybrid": 56,
-          "total_ev": 134
-        },
-        {
-          "period": "2023Q3",
-          "bev": 129,
-          "hybrid": 76,
-          "total_ev": 205
-        },
-        {
-          "period": "2023Q4",
-          "bev": 198,
-          "hybrid": 107,
-          "total_ev": 305
-        },
-        {
-          "period": "2024Q1",
-          "bev": 106,
-          "hybrid": 102,
-          "total_ev": 208
-        },
-        {
-          "period": "2024Q2",
-          "bev": 100,
-          "hybrid": 88,
-          "total_ev": 188
-        },
-        {
-          "period": "2024Q3",
-          "bev": 111,
-          "hybrid": 80,
-          "total_ev": 191
-        },
-        {
-          "period": "2024Q4",
-          "bev": 137,
-          "hybrid": 109,
-          "total_ev": 246
-        },
-        {
-          "period": "2025Q1",
-          "bev": 93,
-          "hybrid": 88,
-          "total_ev": 181
-        },
-        {
-          "period": "2025Q2",
-          "bev": 180,
-          "hybrid": 105,
-          "total_ev": 285
-        },
-        {
-          "period": "2025Q3",
-          "bev": 153,
-          "hybrid": 119,
-          "total_ev": 272
-        },
-        {
-          "period": "2025Q4",
-          "bev": 290,
-          "hybrid": 120,
-          "total_ev": 410
-        },
-        {
-          "period": "2026Q1",
-          "bev": 193,
-          "hybrid": 112,
-          "total_ev": 305
-        },
-        {
-          "period": "2026Q2",
-          "bev": 90,
-          "hybrid": 38,
-          "total_ev": 128
+          "period": "2026Q4",
+          "bev": 32,
+          "hybrid": 29,
+          "total_ev": 61
         }
       ],
       "Pahang": [
@@ -1715,127 +1835,151 @@
         },
         {
           "period": "2026Q2",
-          "bev": 41,
-          "hybrid": 18,
-          "total_ev": 59
+          "bev": 92,
+          "hybrid": 53,
+          "total_ev": 145
+        },
+        {
+          "period": "2026Q3",
+          "bev": 65,
+          "hybrid": 78,
+          "total_ev": 143
+        },
+        {
+          "period": "2026Q4",
+          "bev": 35,
+          "hybrid": 46,
+          "total_ev": 81
         }
       ],
-      "Selangor": [
+      "Penang": [
         {
           "period": "2022Q1",
-          "bev": 21,
-          "hybrid": 45,
-          "total_ev": 66
+          "bev": 11,
+          "hybrid": 33,
+          "total_ev": 44
         },
         {
           "period": "2022Q2",
-          "bev": 34,
-          "hybrid": 69,
-          "total_ev": 103
+          "bev": 26,
+          "hybrid": 54,
+          "total_ev": 80
         },
         {
           "period": "2022Q3",
-          "bev": 59,
-          "hybrid": 113,
-          "total_ev": 172
+          "bev": 44,
+          "hybrid": 85,
+          "total_ev": 129
         },
         {
           "period": "2022Q4",
-          "bev": 102,
-          "hybrid": 130,
-          "total_ev": 232
+          "bev": 63,
+          "hybrid": 114,
+          "total_ev": 177
         },
         {
           "period": "2023Q1",
-          "bev": 107,
-          "hybrid": 168,
-          "total_ev": 275
+          "bev": 41,
+          "hybrid": 108,
+          "total_ev": 149
         },
         {
           "period": "2023Q2",
-          "bev": 123,
-          "hybrid": 113,
-          "total_ev": 236
+          "bev": 78,
+          "hybrid": 56,
+          "total_ev": 134
         },
         {
           "period": "2023Q3",
-          "bev": 152,
-          "hybrid": 117,
-          "total_ev": 269
+          "bev": 129,
+          "hybrid": 76,
+          "total_ev": 205
         },
         {
           "period": "2023Q4",
-          "bev": 358,
-          "hybrid": 170,
-          "total_ev": 528
+          "bev": 198,
+          "hybrid": 107,
+          "total_ev": 305
         },
         {
           "period": "2024Q1",
-          "bev": 269,
-          "hybrid": 180,
-          "total_ev": 449
+          "bev": 106,
+          "hybrid": 102,
+          "total_ev": 208
         },
         {
           "period": "2024Q2",
-          "bev": 328,
-          "hybrid": 126,
-          "total_ev": 454
+          "bev": 100,
+          "hybrid": 88,
+          "total_ev": 188
         },
         {
           "period": "2024Q3",
-          "bev": 263,
-          "hybrid": 167,
-          "total_ev": 430
+          "bev": 111,
+          "hybrid": 80,
+          "total_ev": 191
         },
         {
           "period": "2024Q4",
-          "bev": 272,
-          "hybrid": 192,
-          "total_ev": 464
+          "bev": 137,
+          "hybrid": 109,
+          "total_ev": 246
         },
         {
           "period": "2025Q1",
-          "bev": 218,
-          "hybrid": 188,
-          "total_ev": 406
+          "bev": 93,
+          "hybrid": 88,
+          "total_ev": 181
         },
         {
           "period": "2025Q2",
-          "bev": 368,
-          "hybrid": 181,
-          "total_ev": 549
+          "bev": 180,
+          "hybrid": 105,
+          "total_ev": 285
         },
         {
           "period": "2025Q3",
-          "bev": 371,
-          "hybrid": 240,
-          "total_ev": 611
+          "bev": 153,
+          "hybrid": 119,
+          "total_ev": 272
         },
         {
           "period": "2025Q4",
-          "bev": 700,
-          "hybrid": 244,
-          "total_ev": 944
+          "bev": 290,
+          "hybrid": 120,
+          "total_ev": 410
         },
         {
           "period": "2026Q1",
-          "bev": 416,
-          "hybrid": 205,
-          "total_ev": 621
+          "bev": 193,
+          "hybrid": 112,
+          "total_ev": 305
         },
         {
           "period": "2026Q2",
-          "bev": 135,
-          "hybrid": 136,
-          "total_ev": 271
+          "bev": 238,
+          "hybrid": 137,
+          "total_ev": 375
+        },
+        {
+          "period": "2026Q3",
+          "bev": 230,
+          "hybrid": 154,
+          "total_ev": 384
+        },
+        {
+          "period": "2026Q4",
+          "bev": 91,
+          "hybrid": 121,
+          "total_ev": 212
         }
       ],
-      "Sarawak": [
+      "Perak": [
         {
           "period": "2022Q1",
-          "bev": 0,
-          "hybrid": 22,
-          "total_ev": 22
+          "bev": 1,
+          "hybrid": 9,
+          "total_ev": 10
         },
         {
           "period": "2022Q2",
@@ -1845,102 +1989,236 @@
         },
         {
           "period": "2022Q3",
-          "bev": 11,
-          "hybrid": 37,
-          "total_ev": 48
+          "bev": 24,
+          "hybrid": 26,
+          "total_ev": 50
         },
         {
           "period": "2022Q4",
-          "bev": 23,
-          "hybrid": 38,
-          "total_ev": 61
+          "bev": 30,
+          "hybrid": 32,
+          "total_ev": 62
         },
         {
           "period": "2023Q1",
-          "bev": 14,
-          "hybrid": 41,
-          "total_ev": 55
+          "bev": 26,
+          "hybrid": 50,
+          "total_ev": 76
         },
         {
           "period": "2023Q2",
-          "bev": 35,
-          "hybrid": 25,
-          "total_ev": 60
+          "bev": 46,
+          "hybrid": 22,
+          "total_ev": 68
         },
         {
           "period": "2023Q3",
-          "bev": 36,
-          "hybrid": 24,
-          "total_ev": 60
+          "bev": 52,
+          "hybrid": 31,
+          "total_ev": 83
         },
         {
           "period": "2023Q4",
-          "bev": 69,
-          "hybrid": 42,
-          "total_ev": 111
+          "bev": 68,
+          "hybrid": 54,
+          "total_ev": 122
         },
         {
           "period": "2024Q1",
-          "bev": 28,
-          "hybrid": 35,
-          "total_ev": 63
+          "bev": 41,
+          "hybrid": 45,
+          "total_ev": 86
         },
         {
           "period": "2024Q2",
-          "bev": 48,
-          "hybrid": 29,
-          "total_ev": 77
+          "bev": 56,
+          "hybrid": 28,
+          "total_ev": 84
         },
         {
           "period": "2024Q3",
-          "bev": 46,
-          "hybrid": 35,
-          "total_ev": 81
+          "bev": 50,
+          "hybrid": 36,
+          "total_ev": 86
         },
         {
           "period": "2024Q4",
-          "bev": 59,
-          "hybrid": 32,
-          "total_ev": 91
+          "bev": 42,
+          "hybrid": 53,
+          "total_ev": 95
         },
         {
           "period": "2025Q1",
-          "bev": 55,
-          "hybrid": 44,
-          "total_ev": 99
+          "bev": 32,
+          "hybrid": 43,
+          "total_ev": 75
         },
         {
           "period": "2025Q2",
-          "bev": 83,
-          "hybrid": 30,
-          "total_ev": 113
+          "bev": 64,
+          "hybrid": 46,
+          "total_ev": 110
         },
         {
           "period": "2025Q3",
-          "bev": 61,
-          "hybrid": 55,
-          "total_ev": 116
+          "bev": 39,
+          "hybrid": 47,
+          "total_ev": 86
         },
         {
           "period": "2025Q4",
-          "bev": 95,
-          "hybrid": 43,
-          "total_ev": 138
+          "bev": 128,
+          "hybrid": 34,
+          "total_ev": 162
         },
         {
           "period": "2026Q1",
-          "bev": 106,
-          "hybrid": 46,
-          "total_ev": 152
+          "bev": 71,
+          "hybrid": 48,
+          "total_ev": 119
         },
         {
           "period": "2026Q2",
-          "bev": 42,
-          "hybrid": 27,
-          "total_ev": 69
+          "bev": 112,
+          "hybrid": 101,
+          "total_ev": 213
+        },
+        {
+          "period": "2026Q3",
+          "bev": 110,
+          "hybrid": 83,
+          "total_ev": 193
+        },
+        {
+          "period": "2026Q4",
+          "bev": 36,
+          "hybrid": 59,
+          "total_ev": 95
         }
       ],
-      "Labuan": [
+      "Perlis": [
+        {
+          "period": "2022Q1",
+          "bev": 0,
+          "hybrid": 4,
+          "total_ev": 4
+        },
+        {
+          "period": "2022Q2",
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
+        },
+        {
+          "period": "2022Q3",
+          "bev": 0,
+          "hybrid": 2,
+          "total_ev": 2
+        },
+        {
+          "period": "2022Q4",
+          "bev": 0,
+          "hybrid": 2,
+          "total_ev": 2
+        },
+        {
+          "period": "2023Q1",
+          "bev": 1,
+          "hybrid": 4,
+          "total_ev": 5
+        },
+        {
+          "period": "2023Q2",
+          "bev": 0,
+          "hybrid": 1,
+          "total_ev": 1
+        },
+        {
+          "period": "2023Q3",
+          "bev": 0,
+          "hybrid": 5,
+          "total_ev": 5
+        },
+        {
+          "period": "2023Q4",
+          "bev": 3,
+          "hybrid": 6,
+          "total_ev": 9
+        },
+        {
+          "period": "2024Q1",
+          "bev": 4,
+          "hybrid": 4,
+          "total_ev": 8
+        },
+        {
+          "period": "2024Q2",
+          "bev": 6,
+          "hybrid": 5,
+          "total_ev": 11
+        },
+        {
+          "period": "2024Q3",
+          "bev": 3,
+          "hybrid": 2,
+          "total_ev": 5
+        },
+        {
+          "period": "2024Q4",
+          "bev": 6,
+          "hybrid": 4,
+          "total_ev": 10
+        },
+        {
+          "period": "2025Q1",
+          "bev": 7,
+          "hybrid": 3,
+          "total_ev": 10
+        },
+        {
+          "period": "2025Q2",
+          "bev": 10,
+          "hybrid": 10,
+          "total_ev": 20
+        },
+        {
+          "period": "2025Q3",
+          "bev": 5,
+          "hybrid": 11,
+          "total_ev": 16
+        },
+        {
+          "period": "2025Q4",
+          "bev": 4,
+          "hybrid": 13,
+          "total_ev": 17
+        },
+        {
+          "period": "2026Q1",
+          "bev": 5,
+          "hybrid": 6,
+          "total_ev": 11
+        },
+        {
+          "period": "2026Q2",
+          "bev": 8,
+          "hybrid": 11,
+          "total_ev": 19
+        },
+        {
+          "period": "2026Q3",
+          "bev": 12,
+          "hybrid": 18,
+          "total_ev": 30
+        },
+        {
+          "period": "2026Q4",
+          "bev": 1,
+          "hybrid": 13,
+          "total_ev": 14
+        }
+      ],
+      "Putrajaya": [
         {
           "period": "2022Q1",
           "bev": 0,
@@ -1955,57 +2233,27 @@
         },
         {
           "period": "2022Q3",
-          "bev": 1,
-          "hybrid": 7,
-          "total_ev": 8
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2022Q4",
-          "bev": 5,
-          "hybrid": 14,
-          "total_ev": 19
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2023Q1",
-          "bev": 1,
-          "hybrid": 8,
-          "total_ev": 9
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2023Q2",
-          "bev": 3,
-          "hybrid": 3,
-          "total_ev": 6
-        },
-        {
-          "period": "2023Q3",
-          "bev": 2,
-          "hybrid": 2,
-          "total_ev": 4
-        },
-        {
-          "period": "2023Q4",
-          "bev": 4,
-          "hybrid": 3,
-          "total_ev": 7
-        },
-        {
-          "period": "2024Q1",
-          "bev": 3,
-          "hybrid": 4,
-          "total_ev": 7
-        },
-        {
-          "period": "2024Q2",
-          "bev": 3,
-          "hybrid": 5,
-          "total_ev": 8
-        },
-        {
-          "period": "2024Q3",
-          "bev": 1,
-          "hybrid": 4,
-          "total_ev": 5
+          "bev": 0,
+          "hybrid": 0,
+          "total_ev": 0
         },
         {
           "period": "2024Q4",
@@ -2119,383 +2367,387 @@
         },
         {
           "period": "2026Q2",
-          "bev": 21,
-          "hybrid": 22,
-          "total_ev": 43
-        }
-      ],
-      "Perlis": [
-        {
-          "period": "2022Q1",
-          "bev": 0,
-          "hybrid": 4,
-          "total_ev": 4
+          "bev": 72,
+          "hybrid": 60,
+          "total_ev": 132
         },
         {
-          "period": "2022Q2",
-          "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "period": "2026Q3",
+          "bev": 93,
+          "hybrid": 70,
+          "total_ev": 163
         },
         {
-          "period": "2022Q3",
-          "bev": 0,
-          "hybrid": 2,
-          "total_ev": 2
-        },
-        {
-          "period": "2022Q4",
-          "bev": 0,
-          "hybrid": 2,
-          "total_ev": 2
-        },
-        {
-          "period": "2023Q1",
-          "bev": 1,
-          "hybrid": 4,
-          "total_ev": 5
-        },
-        {
-          "period": "2023Q2",
-          "bev": 0,
-          "hybrid": 1,
-          "total_ev": 1
-        },
-        {
-          "period": "2023Q3",
-          "bev": 0,
-          "hybrid": 5,
-          "total_ev": 5
-        },
-        {
-          "period": "2023Q4",
-          "bev": 3,
-          "hybrid": 6,
-          "total_ev": 9
-        },
-        {
-          "period": "2024Q1",
-          "bev": 4,
-          "hybrid": 4,
-          "total_ev": 8
-        },
-        {
-          "period": "2024Q2",
-          "bev": 6,
-          "hybrid": 5,
-          "total_ev": 11
-        },
-        {
-          "period": "2024Q3",
-          "bev": 3,
-          "hybrid": 2,
-          "total_ev": 5
-        },
-        {
-          "period": "2024Q4",
-          "bev": 6,
-          "hybrid": 4,
-          "total_ev": 10
-        },
-        {
-          "period": "2025Q1",
-          "bev": 7,
-          "hybrid": 3,
-          "total_ev": 10
-        },
-        {
-          "period": "2025Q2",
-          "bev": 10,
-          "hybrid": 10,
-          "total_ev": 20
-        },
-        {
-          "period": "2025Q3",
-          "bev": 5,
-          "hybrid": 11,
-          "total_ev": 16
-        },
-        {
-          "period": "2025Q4",
-          "bev": 4,
-          "hybrid": 13,
-          "total_ev": 17
-        },
-        {
-          "period": "2026Q1",
-          "bev": 5,
-          "hybrid": 6,
-          "total_ev": 11
-        },
-        {
-          "period": "2026Q2",
-          "bev": 3,
-          "hybrid": 3,
-          "total_ev": 6
-        }
-      ],
-      "Melaka": [
-        {
-          "period": "2022Q1",
-          "bev": 0,
-          "hybrid": 10,
-          "total_ev": 10
-        },
-        {
-          "period": "2022Q2",
-          "bev": 5,
-          "hybrid": 29,
-          "total_ev": 34
-        },
-        {
-          "period": "2022Q3",
-          "bev": 11,
-          "hybrid": 42,
-          "total_ev": 53
-        },
-        {
-          "period": "2022Q4",
-          "bev": 12,
-          "hybrid": 55,
-          "total_ev": 67
-        },
-        {
-          "period": "2023Q1",
-          "bev": 19,
-          "hybrid": 43,
-          "total_ev": 62
-        },
-        {
-          "period": "2023Q2",
-          "bev": 11,
-          "hybrid": 45,
-          "total_ev": 56
-        },
-        {
-          "period": "2023Q3",
-          "bev": 11,
-          "hybrid": 39,
-          "total_ev": 50
-        },
-        {
-          "period": "2023Q4",
-          "bev": 24,
-          "hybrid": 44,
-          "total_ev": 68
-        },
-        {
-          "period": "2024Q1",
-          "bev": 42,
-          "hybrid": 54,
-          "total_ev": 96
-        },
-        {
-          "period": "2024Q2",
-          "bev": 41,
-          "hybrid": 32,
-          "total_ev": 73
-        },
-        {
-          "period": "2024Q3",
-          "bev": 37,
-          "hybrid": 27,
-          "total_ev": 64
-        },
-        {
-          "period": "2024Q4",
+          "period": "2026Q4",
           "bev": 45,
-          "hybrid": 42,
-          "total_ev": 87
-        },
-        {
-          "period": "2025Q1",
-          "bev": 33,
-          "hybrid": 40,
-          "total_ev": 73
-        },
-        {
-          "period": "2025Q2",
-          "bev": 77,
-          "hybrid": 41,
-          "total_ev": 118
-        },
-        {
-          "period": "2025Q3",
-          "bev": 73,
-          "hybrid": 30,
-          "total_ev": 103
-        },
-        {
-          "period": "2025Q4",
-          "bev": 92,
-          "hybrid": 49,
-          "total_ev": 141
-        },
-        {
-          "period": "2026Q1",
-          "bev": 77,
-          "hybrid": 37,
-          "total_ev": 114
-        },
-        {
-          "period": "2026Q2",
-          "bev": 40,
-          "hybrid": 23,
-          "total_ev": 63
+          "hybrid": 74,
+          "total_ev": 119
         }
       ],
-      "Negeri Sembilan": [
+      "Sarawak": [
         {
           "period": "2022Q1",
-          "bev": 1,
-          "hybrid": 11,
-          "total_ev": 12
-        },
-        {
-          "period": "2022Q2",
           "bev": 0,
-          "hybrid": 9,
-          "total_ev": 9
-        },
-        {
-          "period": "2022Q3",
-          "bev": 6,
-          "hybrid": 16,
+          "hybrid": 22,
           "total_ev": 22
         },
         {
+          "period": "2022Q2",
+          "bev": 6,
+          "hybrid": 18,
+          "total_ev": 24
+        },
+        {
+          "period": "2022Q3",
+          "bev": 11,
+          "hybrid": 37,
+          "total_ev": 48
+        },
+        {
           "period": "2022Q4",
-          "bev": 5,
-          "hybrid": 23,
-          "total_ev": 28
-        },
-        {
-          "period": "2023Q1",
-          "bev": 8,
-          "hybrid": 27,
-          "total_ev": 35
-        },
-        {
-          "period": "2023Q2",
-          "bev": 20,
-          "hybrid": 11,
-          "total_ev": 31
-        },
-        {
-          "period": "2023Q3",
-          "bev": 4,
-          "hybrid": 17,
-          "total_ev": 21
-        },
-        {
-          "period": "2023Q4",
-          "bev": 20,
-          "hybrid": 25,
-          "total_ev": 45
-        },
-        {
-          "period": "2024Q1",
-          "bev": 19,
-          "hybrid": 24,
-          "total_ev": 43
-        },
-        {
-          "period": "2024Q2",
-          "bev": 33,
-          "hybrid": 22,
-          "total_ev": 55
-        },
-        {
-          "period": "2024Q3",
-          "bev": 53,
-          "hybrid": 28,
-          "total_ev": 81
-        },
-        {
-          "period": "2024Q4",
           "bev": 23,
-          "hybrid": 24,
-          "total_ev": 47
-        },
-        {
-          "period": "2025Q1",
-          "bev": 24,
-          "hybrid": 26,
-          "total_ev": 50
-        },
-        {
-          "period": "2025Q2",
-          "bev": 26,
-          "hybrid": 25,
-          "total_ev": 51
-        },
-        {
-          "period": "2025Q3",
-          "bev": 32,
-          "hybrid": 29,
+          "hybrid": 38,
           "total_ev": 61
         },
         {
-          "period": "2025Q4",
-          "bev": 47,
-          "hybrid": 26,
-          "total_ev": 73
+          "period": "2023Q1",
+          "bev": 14,
+          "hybrid": 41,
+          "total_ev": 55
         },
         {
-          "period": "2026Q1",
+          "period": "2023Q2",
           "bev": 35,
           "hybrid": 25,
           "total_ev": 60
         },
         {
+          "period": "2023Q3",
+          "bev": 36,
+          "hybrid": 24,
+          "total_ev": 60
+        },
+        {
+          "period": "2023Q4",
+          "bev": 69,
+          "hybrid": 42,
+          "total_ev": 111
+        },
+        {
+          "period": "2024Q1",
+          "bev": 28,
+          "hybrid": 35,
+          "total_ev": 63
+        },
+        {
+          "period": "2024Q2",
+          "bev": 48,
+          "hybrid": 29,
+          "total_ev": 77
+        },
+        {
+          "period": "2024Q3",
+          "bev": 46,
+          "hybrid": 35,
+          "total_ev": 81
+        },
+        {
+          "period": "2024Q4",
+          "bev": 59,
+          "hybrid": 32,
+          "total_ev": 91
+        },
+        {
+          "period": "2025Q1",
+          "bev": 55,
+          "hybrid": 44,
+          "total_ev": 99
+        },
+        {
+          "period": "2025Q2",
+          "bev": 83,
+          "hybrid": 30,
+          "total_ev": 113
+        },
+        {
+          "period": "2025Q3",
+          "bev": 61,
+          "hybrid": 55,
+          "total_ev": 116
+        },
+        {
+          "period": "2025Q4",
+          "bev": 95,
+          "hybrid": 43,
+          "total_ev": 138
+        },
+        {
+          "period": "2026Q1",
+          "bev": 106,
+          "hybrid": 46,
+          "total_ev": 152
+        },
+        {
           "period": "2026Q2",
-          "bev": 11,
-          "hybrid": 14,
-          "total_ev": 25
+          "bev": 139,
+          "hybrid": 72,
+          "total_ev": 211
+        },
+        {
+          "period": "2026Q3",
+          "bev": 145,
+          "hybrid": 83,
+          "total_ev": 228
+        },
+        {
+          "period": "2026Q4",
+          "bev": 69,
+          "hybrid": 59,
+          "total_ev": 128
         }
       ],
-      "Putrajaya": [
+      "Selangor": [
+        {
+          "period": "2022Q1",
+          "bev": 21,
+          "hybrid": 45,
+          "total_ev": 66
+        },
+        {
+          "period": "2022Q2",
+          "bev": 34,
+          "hybrid": 69,
+          "total_ev": 103
+        },
+        {
+          "period": "2022Q3",
+          "bev": 59,
+          "hybrid": 113,
+          "total_ev": 172
+        },
+        {
+          "period": "2022Q4",
+          "bev": 102,
+          "hybrid": 130,
+          "total_ev": 232
+        },
+        {
+          "period": "2023Q1",
+          "bev": 107,
+          "hybrid": 168,
+          "total_ev": 275
+        },
+        {
+          "period": "2023Q2",
+          "bev": 123,
+          "hybrid": 113,
+          "total_ev": 236
+        },
+        {
+          "period": "2023Q3",
+          "bev": 152,
+          "hybrid": 117,
+          "total_ev": 269
+        },
+        {
+          "period": "2023Q4",
+          "bev": 358,
+          "hybrid": 170,
+          "total_ev": 528
+        },
+        {
+          "period": "2024Q1",
+          "bev": 269,
+          "hybrid": 180,
+          "total_ev": 449
+        },
+        {
+          "period": "2024Q2",
+          "bev": 328,
+          "hybrid": 126,
+          "total_ev": 454
+        },
+        {
+          "period": "2024Q3",
+          "bev": 263,
+          "hybrid": 167,
+          "total_ev": 430
+        },
+        {
+          "period": "2024Q4",
+          "bev": 272,
+          "hybrid": 192,
+          "total_ev": 464
+        },
+        {
+          "period": "2025Q1",
+          "bev": 218,
+          "hybrid": 188,
+          "total_ev": 406
+        },
+        {
+          "period": "2025Q2",
+          "bev": 368,
+          "hybrid": 181,
+          "total_ev": 549
+        },
+        {
+          "period": "2025Q3",
+          "bev": 371,
+          "hybrid": 240,
+          "total_ev": 611
+        },
+        {
+          "period": "2025Q4",
+          "bev": 700,
+          "hybrid": 244,
+          "total_ev": 944
+        },
+        {
+          "period": "2026Q1",
+          "bev": 416,
+          "hybrid": 205,
+          "total_ev": 621
+        },
+        {
+          "period": "2026Q2",
+          "bev": 435,
+          "hybrid": 417,
+          "total_ev": 852
+        },
+        {
+          "period": "2026Q3",
+          "bev": 550,
+          "hybrid": 414,
+          "total_ev": 964
+        },
+        {
+          "period": "2026Q4",
+          "bev": 185,
+          "hybrid": 251,
+          "total_ev": 436
+        }
+      ],
+      "Terengganu": [
         {
           "period": "2022Q1",
           "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "hybrid": 2,
+          "total_ev": 2
         },
         {
           "period": "2022Q2",
           "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "hybrid": 6,
+          "total_ev": 6
         },
         {
           "period": "2022Q3",
-          "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "bev": 2,
+          "hybrid": 14,
+          "total_ev": 16
         },
         {
           "period": "2022Q4",
-          "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "bev": 1,
+          "hybrid": 5,
+          "total_ev": 6
         },
         {
           "period": "2023Q1",
-          "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "bev": 2,
+          "hybrid": 16,
+          "total_ev": 18
         },
         {
           "period": "2023Q2",
           "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "hybrid": 12,
+          "total_ev": 12
+        },
+        {
+          "period": "2023Q3",
+          "bev": 1,
+          "hybrid": 9,
+          "total_ev": 10
+        },
+        {
+          "period": "2023Q4",
+          "bev": 3,
+          "hybrid": 17,
+          "total_ev": 20
+        },
+        {
+          "period": "2024Q1",
+          "bev": 1,
+          "hybrid": 18,
+          "total_ev": 19
+        },
+        {
+          "period": "2024Q2",
+          "bev": 4,
+          "hybrid": 15,
+          "total_ev": 19
+        },
+        {
+          "period": "2024Q3",
+          "bev": 4,
+          "hybrid": 9,
+          "total_ev": 13
         },
         {
           "period": "2024Q4",
-          "bev": 0,
-          "hybrid": 0,
-          "total_ev": 0
+          "bev": 7,
+          "hybrid": 16,
+          "total_ev": 23
+        },
+        {
+          "period": "2025Q1",
+          "bev": 9,
+          "hybrid": 15,
+          "total_ev": 24
+        },
+        {
+          "period": "2025Q2",
+          "bev": 8,
+          "hybrid": 18,
+          "total_ev": 26
+        },
+        {
+          "period": "2025Q3",
+          "bev": 10,
+          "hybrid": 19,
+          "total_ev": 29
+        },
+        {
+          "period": "2025Q4",
+          "bev": 31,
+          "hybrid": 20,
+          "total_ev": 51
+        },
+        {
+          "period": "2026Q1",
+          "bev": 18,
+          "hybrid": 13,
+          "total_ev": 31
+        },
+        {
+          "period": "2026Q2",
+          "bev": 23,
+          "hybrid": 36,
+          "total_ev": 59
+        },
+        {
+          "period": "2026Q3",
+          "bev": 31,
+          "hybrid": 32,
+          "total_ev": 63
+        },
+        {
+          "period": "2026Q4",
+          "bev": 11,
+          "hybrid": 16,
+          "total_ev": 27
         }
       ]
     }
@@ -2504,51 +2756,51 @@
     "by_year": {
       "all": [
         {
-          "make": "Byd",
-          "count": 31154,
-          "share": 36.3
+          "make": "Proton",
+          "count": 38595,
+          "share": 31.7
         },
         {
-          "make": "Proton",
-          "count": 18753,
-          "share": 21.9
+          "make": "Byd",
+          "count": 36221,
+          "share": 29.8
         },
         {
           "make": "Tesla",
-          "count": 15426,
-          "share": 18.0
+          "count": 19435,
+          "share": 16.0
         },
         {
           "make": "Bmw",
-          "count": 8227,
-          "share": 9.6
+          "count": 8722,
+          "share": 7.2
         },
         {
           "make": "Zeekr",
-          "count": 3849,
-          "share": 4.5
+          "count": 6573,
+          "share": 5.4
         },
         {
           "make": "Chery",
-          "count": 3693,
-          "share": 4.3
-        },
-        {
-          "make": "Mercedes Benz",
-          "count": 2381,
-          "share": 2.8
+          "count": 6426,
+          "share": 5.3
         },
         {
           "make": "Xpeng",
-          "count": 2327,
-          "share": 2.7
+          "count": 3091,
+          "share": 2.5
+        },
+        {
+          "make": "Mini",
+          "count": 2533,
+          "share": 2.1
         }
       ],
       "2022": [
         {
           "make": "Bmw",
           "count": 1310,
-          "share": 43.6
+          "share": 43.5
         },
         {
           "make": "Volvo",
@@ -2557,8 +2809,8 @@
         },
         {
           "make": "Tesla",
-          "count": 305,
-          "share": 10.1
+          "count": 306,
+          "share": 10.2
         },
         {
           "make": "Hyundai",
@@ -2578,7 +2830,7 @@
         {
           "make": "Porsche",
           "count": 185,
-          "share": 6.2
+          "share": 6.1
         },
         {
           "make": "Kia",
@@ -2636,8 +2888,8 @@
         },
         {
           "make": "Tesla",
-          "count": 5136,
-          "share": 27.4
+          "count": 5137,
+          "share": 27.5
         },
         {
           "make": "Bmw",
@@ -2715,42 +2967,42 @@
       "2026": [
         {
           "make": "Proton",
-          "count": 9863,
-          "share": 53.1
+          "count": 29705,
+          "share": 53.2
         },
         {
           "make": "Byd",
-          "count": 3674,
-          "share": 19.8
-        },
-        {
-          "make": "Chery",
-          "count": 1593,
-          "share": 8.6
-        },
-        {
-          "make": "Zeekr",
-          "count": 1214,
-          "share": 6.5
+          "count": 8741,
+          "share": 15.6
         },
         {
           "make": "Tesla",
-          "count": 830,
-          "share": 4.5
+          "count": 4837,
+          "share": 8.7
         },
         {
-          "make": "Mg",
-          "count": 579,
-          "share": 3.1
+          "make": "Chery",
+          "count": 4326,
+          "share": 7.7
+        },
+        {
+          "make": "Zeekr",
+          "count": 3938,
+          "share": 7.1
         },
         {
           "make": "Leapmotor",
-          "count": 429,
-          "share": 2.3
+          "count": 1963,
+          "share": 3.5
+        },
+        {
+          "make": "Mg",
+          "count": 1189,
+          "share": 2.1
         },
         {
           "make": "Xpeng",
-          "count": 394,
+          "count": 1158,
           "share": 2.1
         }
       ]
@@ -2759,483 +3011,291 @@
       "Klang Valley": [
         {
           "make": "Byd",
-          "count": 3236,
-          "share": 28.6
-        },
-        {
-          "make": "Bmw",
-          "count": 2476,
-          "share": 21.9
+          "count": 3562,
+          "share": 25.9
         },
         {
           "make": "Tesla",
-          "count": 2410,
-          "share": 21.3
+          "count": 2888,
+          "share": 21.0
+        },
+        {
+          "make": "Bmw",
+          "count": 2617,
+          "share": 19.0
         },
         {
           "make": "Proton",
-          "count": 1174,
-          "share": 10.4
+          "count": 1895,
+          "share": 13.8
         },
         {
           "make": "Zeekr",
-          "count": 1080,
-          "share": 9.5
+          "count": 1803,
+          "share": 13.1
         },
         {
           "make": "Porsche",
-          "count": 934,
-          "share": 8.3
+          "count": 1010,
+          "share": 7.3
         }
       ],
       "Northern": [
         {
           "make": "Byd",
-          "count": 848,
-          "share": 34.3
+          "count": 933,
+          "share": 30.3
         },
         {
           "make": "Bmw",
-          "count": 623,
-          "share": 25.2
+          "count": 658,
+          "share": 21.3
         },
         {
           "make": "Proton",
-          "count": 381,
-          "share": 15.4
+          "count": 621,
+          "share": 20.1
         },
         {
           "make": "Tesla",
-          "count": 349,
-          "share": 14.1
-        },
-        {
-          "make": "Porsche",
-          "count": 136,
-          "share": 5.5
+          "count": 451,
+          "share": 14.6
         },
         {
           "make": "Chery",
-          "count": 132,
-          "share": 5.3
+          "count": 221,
+          "share": 7.2
+        },
+        {
+          "make": "Zeekr",
+          "count": 200,
+          "share": 6.5
         }
       ],
       "Southern": [
         {
           "make": "Byd",
-          "count": 809,
-          "share": 33.9
-        },
-        {
-          "make": "Tesla",
-          "count": 487,
-          "share": 20.4
+          "count": 917,
+          "share": 27.9
         },
         {
           "make": "Proton",
-          "count": 430,
-          "share": 18.0
+          "count": 817,
+          "share": 24.8
+        },
+        {
+          "make": "Tesla",
+          "count": 646,
+          "share": 19.6
         },
         {
           "make": "Bmw",
-          "count": 367,
-          "share": 15.4
+          "count": 386,
+          "share": 11.7
         },
         {
           "make": "Chery",
-          "count": 171,
-          "share": 7.2
+          "count": 322,
+          "share": 9.8
         },
         {
-          "make": "Mini",
-          "count": 125,
-          "share": 5.2
+          "make": "Zeekr",
+          "count": 201,
+          "share": 6.1
         }
       ],
       "East Coast": [
         {
           "make": "Proton",
-          "count": 277,
-          "share": 43.6
+          "count": 385,
+          "share": 43.2
         },
         {
           "make": "Byd",
-          "count": 199,
-          "share": 31.3
-        },
-        {
-          "make": "Tesla",
-          "count": 51,
-          "share": 8.0
-        },
-        {
-          "make": "Bmw",
-          "count": 49,
-          "share": 7.7
+          "count": 257,
+          "share": 28.8
         },
         {
           "make": "Chery",
-          "count": 41,
-          "share": 6.5
+          "count": 72,
+          "share": 8.1
+        },
+        {
+          "make": "Tesla",
+          "count": 71,
+          "share": 8.0
         },
         {
           "make": "Dong Feng",
-          "count": 18,
-          "share": 2.8
+          "count": 55,
+          "share": 6.2
+        },
+        {
+          "make": "Bmw",
+          "count": 51,
+          "share": 5.7
         }
       ],
       "Borneo": [
         {
           "make": "Byd",
-          "count": 768,
-          "share": 50.8
-        },
-        {
-          "make": "Bmw",
-          "count": 318,
-          "share": 21.0
+          "count": 837,
+          "share": 43.9
         },
         {
           "make": "Proton",
-          "count": 183,
-          "share": 12.1
+          "count": 342,
+          "share": 17.9
+        },
+        {
+          "make": "Bmw",
+          "count": 330,
+          "share": 17.3
         },
         {
           "make": "Tesla",
-          "count": 104,
-          "share": 6.9
-        },
-        {
-          "make": "Mg",
-          "count": 74,
-          "share": 4.9
+          "count": 140,
+          "share": 7.3
         },
         {
           "make": "Chery",
-          "count": 64,
-          "share": 4.2
+          "count": 135,
+          "share": 7.1
+        },
+        {
+          "make": "Mg",
+          "count": 122,
+          "share": 6.4
         }
       ]
     },
     "by_state": {
-      "Terengganu": [
-        {
-          "make": "Byd",
-          "count": 43,
-          "share": 46.7
-        },
-        {
-          "make": "Proton",
-          "count": 28,
-          "share": 30.4
-        },
-        {
-          "make": "Tesla",
-          "count": 6,
-          "share": 6.5
-        },
-        {
-          "make": "Chery",
-          "count": 6,
-          "share": 6.5
-        },
-        {
-          "make": "Bmw",
-          "count": 5,
-          "share": 5.4
-        },
-        {
-          "make": "Mercedes Benz",
-          "count": 4,
-          "share": 4.3
-        }
-      ],
       "Johor": [
         {
           "make": "Byd",
-          "count": 572,
-          "share": 33.2
-        },
-        {
-          "make": "Tesla",
-          "count": 386,
-          "share": 22.4
+          "count": 647,
+          "share": 27.0
         },
         {
           "make": "Proton",
-          "count": 276,
-          "share": 16.0
+          "count": 572,
+          "share": 23.9
+        },
+        {
+          "make": "Tesla",
+          "count": 521,
+          "share": 21.7
         },
         {
           "make": "Bmw",
-          "count": 265,
-          "share": 15.4
+          "count": 275,
+          "share": 11.5
         },
         {
           "make": "Chery",
-          "count": 127,
-          "share": 7.4
+          "count": 234,
+          "share": 9.8
         },
         {
           "make": "Zeekr",
-          "count": 97,
-          "share": 5.6
+          "count": 148,
+          "share": 6.2
         }
       ],
       "Kedah": [
         {
           "make": "Byd",
-          "count": 204,
-          "share": 47.3
+          "count": 226,
+          "share": 41.8
         },
         {
           "make": "Proton",
-          "count": 92,
-          "share": 21.3
-        },
-        {
-          "make": "Bmw",
-          "count": 38,
-          "share": 8.8
-        },
-        {
-          "make": "Tesla",
-          "count": 38,
-          "share": 8.8
-        },
-        {
-          "make": "Smart",
-          "count": 30,
-          "share": 7.0
+          "count": 138,
+          "share": 25.5
         },
         {
           "make": "Leapmotor",
-          "count": 29,
-          "share": 6.7
+          "count": 54,
+          "share": 10.0
+        },
+        {
+          "make": "Tesla",
+          "count": 51,
+          "share": 9.4
+        },
+        {
+          "make": "Bmw",
+          "count": 41,
+          "share": 7.6
+        },
+        {
+          "make": "Chery",
+          "count": 31,
+          "share": 5.7
         }
       ],
       "Kelantan": [
         {
           "make": "Byd",
-          "count": 77,
-          "share": 44.5
+          "count": 94,
+          "share": 38.2
         },
         {
           "make": "Proton",
-          "count": 51,
-          "share": 29.5
+          "count": 88,
+          "share": 35.8
+        },
+        {
+          "make": "Chery",
+          "count": 19,
+          "share": 7.7
+        },
+        {
+          "make": "Tesla",
+          "count": 19,
+          "share": 7.7
         },
         {
           "make": "Bmw",
           "count": 17,
-          "share": 9.8
-        },
-        {
-          "make": "Tesla",
-          "count": 13,
-          "share": 7.5
+          "share": 6.9
         },
         {
           "make": "Neta",
           "count": 9,
-          "share": 5.2
-        },
-        {
-          "make": "Chery",
-          "count": 6,
-          "share": 3.5
+          "share": 3.7
         }
       ],
       "Kuala Lumpur": [
         {
           "make": "Byd",
-          "count": 2481,
-          "share": 30.0
+          "count": 2710,
+          "share": 27.2
         },
         {
           "make": "Bmw",
-          "count": 2027,
-          "share": 24.5
+          "count": 2146,
+          "share": 21.5
         },
         {
           "make": "Tesla",
-          "count": 1347,
-          "share": 16.3
+          "count": 1692,
+          "share": 17.0
         },
         {
           "make": "Zeekr",
-          "count": 867,
-          "share": 10.5
+          "count": 1432,
+          "share": 14.4
+        },
+        {
+          "make": "Proton",
+          "count": 1169,
+          "share": 11.7
         },
         {
           "make": "Mercedes Benz",
-          "count": 815,
-          "share": 9.9
-        },
-        {
-          "make": "Proton",
-          "count": 737,
-          "share": 8.9
-        }
-      ],
-      "Perak": [
-        {
-          "make": "Bmw",
-          "count": 211,
-          "share": 34.7
-        },
-        {
-          "make": "Byd",
-          "count": 151,
-          "share": 24.8
-        },
-        {
-          "make": "Proton",
-          "count": 77,
-          "share": 12.7
-        },
-        {
-          "make": "Tesla",
-          "count": 76,
-          "share": 12.5
-        },
-        {
-          "make": "Chery",
-          "count": 48,
-          "share": 7.9
-        },
-        {
-          "make": "Mini",
-          "count": 45,
-          "share": 7.4
-        }
-      ],
-      "Penang": [
-        {
-          "make": "Byd",
-          "count": 478,
-          "share": 32.3
-        },
-        {
-          "make": "Bmw",
-          "count": 372,
-          "share": 25.1
-        },
-        {
-          "make": "Tesla",
-          "count": 232,
-          "share": 15.7
-        },
-        {
-          "make": "Proton",
-          "count": 198,
-          "share": 13.4
-        },
-        {
-          "make": "Porsche",
-          "count": 124,
-          "share": 8.4
-        },
-        {
-          "make": "Mini",
-          "count": 78,
-          "share": 5.3
-        }
-      ],
-      "Pahang": [
-        {
-          "make": "Proton",
-          "count": 198,
-          "share": 51.7
-        },
-        {
-          "make": "Byd",
-          "count": 79,
-          "share": 20.6
-        },
-        {
-          "make": "Tesla",
-          "count": 32,
-          "share": 8.4
-        },
-        {
-          "make": "Chery",
-          "count": 29,
-          "share": 7.6
-        },
-        {
-          "make": "Bmw",
-          "count": 27,
-          "share": 7.0
-        },
-        {
-          "make": "Dong Feng",
-          "count": 18,
-          "share": 4.7
-        }
-      ],
-      "Selangor": [
-        {
-          "make": "Tesla",
-          "count": 1063,
-          "share": 33.8
-        },
-        {
-          "make": "Byd",
-          "count": 755,
-          "share": 24.0
-        },
-        {
-          "make": "Bmw",
-          "count": 449,
-          "share": 14.3
-        },
-        {
-          "make": "Proton",
-          "count": 437,
-          "share": 13.9
-        },
-        {
-          "make": "Porsche",
-          "count": 224,
-          "share": 7.1
-        },
-        {
-          "make": "Zeekr",
-          "count": 213,
-          "share": 6.8
-        }
-      ],
-      "Sarawak": [
-        {
-          "make": "Byd",
-          "count": 223,
-          "share": 34.0
-        },
-        {
-          "make": "Bmw",
-          "count": 157,
-          "share": 23.9
-        },
-        {
-          "make": "Proton",
-          "count": 131,
-          "share": 20.0
-        },
-        {
-          "make": "Mg",
-          "count": 72,
-          "share": 11.0
-        },
-        {
-          "make": "Tesla",
-          "count": 44,
-          "share": 6.7
-        },
-        {
-          "make": "Chery",
-          "count": 29,
-          "share": 4.4
+          "count": 820,
+          "share": 8.2
         }
       ],
       "Labuan": [
@@ -3260,286 +3320,478 @@
           "share": 13.0
         },
         {
-          "make": "Mercedes Benz",
-          "count": 2,
-          "share": 8.7
-        },
-        {
           "make": "Kia",
           "count": 2,
           "share": 8.7
-        }
-      ],
-      "Sabah": [
-        {
-          "make": "Byd",
-          "count": 537,
-          "share": 62.7
         },
         {
-          "make": "Bmw",
-          "count": 157,
-          "share": 18.3
-        },
-        {
-          "make": "Tesla",
-          "count": 56,
-          "share": 6.5
-        },
-        {
-          "make": "Proton",
-          "count": 52,
-          "share": 6.1
-        },
-        {
-          "make": "Chery",
-          "count": 35,
-          "share": 4.1
-        },
-        {
-          "make": "Mini",
-          "count": 20,
-          "share": 2.3
-        }
-      ],
-      "Perlis": [
-        {
-          "make": "Byd",
-          "count": 15,
-          "share": 28.8
-        },
-        {
-          "make": "Chery",
-          "count": 15,
-          "share": 28.8
-        },
-        {
-          "make": "Proton",
-          "count": 14,
-          "share": 26.9
-        },
-        {
-          "make": "Leapmotor",
-          "count": 3,
-          "share": 5.8
-        },
-        {
-          "make": "Tesla",
-          "count": 3,
-          "share": 5.8
-        },
-        {
-          "make": "Great Wall",
+          "make": "Mercedes Benz",
           "count": 2,
-          "share": 3.8
+          "share": 8.7
         }
       ],
       "Melaka": [
         {
           "make": "Byd",
-          "count": 181,
-          "share": 39.3
+          "count": 204,
+          "share": 35.4
         },
         {
           "make": "Proton",
-          "count": 99,
-          "share": 21.5
+          "count": 141,
+          "share": 24.5
         },
         {
           "make": "Tesla",
-          "count": 62,
-          "share": 13.5
+          "count": 75,
+          "share": 13.0
         },
         {
           "make": "Bmw",
-          "count": 58,
-          "share": 12.6
+          "count": 63,
+          "share": 10.9
         },
         {
-          "make": "Volvo",
-          "count": 33,
-          "share": 7.2
+          "make": "Chery",
+          "count": 55,
+          "share": 9.5
         },
         {
-          "make": "Mini",
-          "count": 27,
-          "share": 5.9
+          "make": "Zeekr",
+          "count": 38,
+          "share": 6.6
         }
       ],
       "Negeri Sembilan": [
         {
+          "make": "Proton",
+          "count": 104,
+          "share": 27.6
+        },
+        {
           "make": "Neta",
-          "count": 73,
-          "share": 25.0
+          "count": 76,
+          "share": 20.2
         },
         {
           "make": "Byd",
-          "count": 56,
-          "share": 19.2
-        },
-        {
-          "make": "Proton",
-          "count": 55,
-          "share": 18.8
-        },
-        {
-          "make": "Bmw",
-          "count": 44,
-          "share": 15.1
+          "count": 66,
+          "share": 17.5
         },
         {
           "make": "Tesla",
-          "count": 39,
-          "share": 13.4
+          "count": 50,
+          "share": 13.3
+        },
+        {
+          "make": "Bmw",
+          "count": 48,
+          "share": 12.7
+        },
+        {
+          "make": "Chery",
+          "count": 33,
+          "share": 8.8
+        }
+      ],
+      "Pahang": [
+        {
+          "make": "Proton",
+          "count": 242,
+          "share": 46.5
+        },
+        {
+          "make": "Byd",
+          "count": 110,
+          "share": 21.2
+        },
+        {
+          "make": "Dong Feng",
+          "count": 54,
+          "share": 10.4
+        },
+        {
+          "make": "Chery",
+          "count": 44,
+          "share": 8.5
+        },
+        {
+          "make": "Tesla",
+          "count": 42,
+          "share": 8.1
+        },
+        {
+          "make": "Bmw",
+          "count": 28,
+          "share": 5.4
+        }
+      ],
+      "Penang": [
+        {
+          "make": "Byd",
+          "count": 521,
+          "share": 29.0
+        },
+        {
+          "make": "Bmw",
+          "count": 392,
+          "share": 21.8
+        },
+        {
+          "make": "Proton",
+          "count": 329,
+          "share": 18.3
+        },
+        {
+          "make": "Tesla",
+          "count": 296,
+          "share": 16.5
+        },
+        {
+          "make": "Porsche",
+          "count": 135,
+          "share": 7.5
+        },
+        {
+          "make": "Zeekr",
+          "count": 122,
+          "share": 6.8
+        }
+      ],
+      "Perak": [
+        {
+          "make": "Bmw",
+          "count": 222,
+          "share": 29.6
+        },
+        {
+          "make": "Byd",
+          "count": 170,
+          "share": 22.6
+        },
+        {
+          "make": "Proton",
+          "count": 132,
+          "share": 17.6
+        },
+        {
+          "make": "Tesla",
+          "count": 100,
+          "share": 13.3
+        },
+        {
+          "make": "Chery",
+          "count": 64,
+          "share": 8.5
+        },
+        {
+          "make": "Mini",
+          "count": 63,
+          "share": 8.4
+        }
+      ],
+      "Perlis": [
+        {
+          "make": "Proton",
+          "count": 22,
+          "share": 31.9
+        },
+        {
+          "make": "Chery",
+          "count": 20,
+          "share": 29.0
+        },
+        {
+          "make": "Byd",
+          "count": 16,
+          "share": 23.2
+        },
+        {
+          "make": "Leapmotor",
+          "count": 4,
+          "share": 5.8
+        },
+        {
+          "make": "Tesla",
+          "count": 4,
+          "share": 5.8
+        },
+        {
+          "make": "Bmw",
+          "count": 3,
+          "share": 4.3
+        }
+      ],
+      "Putrajaya": [],
+      "Sabah": [
+        {
+          "make": "Byd",
+          "count": 572,
+          "share": 56.1
+        },
+        {
+          "make": "Bmw",
+          "count": 163,
+          "share": 16.0
+        },
+        {
+          "make": "Proton",
+          "count": 112,
+          "share": 11.0
+        },
+        {
+          "make": "Chery",
+          "count": 86,
+          "share": 8.4
+        },
+        {
+          "make": "Tesla",
+          "count": 62,
+          "share": 6.1
         },
         {
           "make": "Mini",
           "count": 25,
-          "share": 8.6
+          "share": 2.5
         }
       ],
-      "Putrajaya": []
+      "Sarawak": [
+        {
+          "make": "Byd",
+          "count": 257,
+          "share": 28.8
+        },
+        {
+          "make": "Proton",
+          "count": 230,
+          "share": 25.8
+        },
+        {
+          "make": "Bmw",
+          "count": 163,
+          "share": 18.3
+        },
+        {
+          "make": "Mg",
+          "count": 119,
+          "share": 13.3
+        },
+        {
+          "make": "Tesla",
+          "count": 74,
+          "share": 8.3
+        },
+        {
+          "make": "Chery",
+          "count": 49,
+          "share": 5.5
+        }
+      ],
+      "Selangor": [
+        {
+          "make": "Tesla",
+          "count": 1196,
+          "share": 30.7
+        },
+        {
+          "make": "Byd",
+          "count": 852,
+          "share": 21.8
+        },
+        {
+          "make": "Proton",
+          "count": 726,
+          "share": 18.6
+        },
+        {
+          "make": "Bmw",
+          "count": 471,
+          "share": 12.1
+        },
+        {
+          "make": "Zeekr",
+          "count": 371,
+          "share": 9.5
+        },
+        {
+          "make": "Chery",
+          "count": 284,
+          "share": 7.3
+        }
+      ],
+      "Terengganu": [
+        {
+          "make": "Proton",
+          "count": 55,
+          "share": 39.9
+        },
+        {
+          "make": "Byd",
+          "count": 53,
+          "share": 38.4
+        },
+        {
+          "make": "Tesla",
+          "count": 10,
+          "share": 7.2
+        },
+        {
+          "make": "Chery",
+          "count": 9,
+          "share": 6.5
+        },
+        {
+          "make": "Bmw",
+          "count": 6,
+          "share": 4.3
+        },
+        {
+          "make": "Xpeng",
+          "count": 5,
+          "share": 3.6
+        }
+      ]
     }
   },
   "parity_matrix": [
     {
       "state": "Kuala Lumpur",
       "region": "Klang Valley",
-      "ev_count": 12671,
-      "ev_share_pct": 12.24,
-      "bays": 170,
-      "charger_share_pct": 6.79,
-      "parity_gap": -5.45,
+      "ev_count": 15277,
+      "ev_share_pct": 10.54,
+      "bays": 203,
+      "charger_share_pct": 6.98,
+      "parity_gap": -3.56,
       "status": "Deficit (Underserved)"
     },
     {
       "state": "Selangor",
       "region": "Klang Valley",
-      "ev_count": 4296,
-      "ev_share_pct": 4.15,
-      "bays": 276,
-      "charger_share_pct": 11.02,
-      "parity_gap": 6.87,
+      "ev_count": 5331,
+      "ev_share_pct": 3.68,
+      "bays": 360,
+      "charger_share_pct": 12.37,
+      "parity_gap": 8.69,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Johor",
       "region": "Southern",
-      "ev_count": 2286,
-      "ev_share_pct": 2.21,
-      "bays": 181,
-      "charger_share_pct": 7.23,
-      "parity_gap": 5.02,
+      "ev_count": 3113,
+      "ev_share_pct": 2.15,
+      "bays": 183,
+      "charger_share_pct": 6.29,
+      "parity_gap": 4.14,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Penang",
       "region": "Northern",
-      "ev_count": 2043,
-      "ev_share_pct": 1.97,
-      "bays": 45,
-      "charger_share_pct": 1.8,
-      "parity_gap": -0.17,
-      "status": "Balanced"
+      "ev_count": 2512,
+      "ev_share_pct": 1.73,
+      "bays": 105,
+      "charger_share_pct": 3.61,
+      "parity_gap": 1.88,
+      "status": "Surplus (Corridor)"
     },
     {
       "state": "Sabah",
       "region": "Borneo",
-      "ev_count": 944,
-      "ev_share_pct": 0.91,
+      "ev_count": 1133,
+      "ev_share_pct": 0.78,
       "bays": 0,
       "charger_share_pct": 0.0,
-      "parity_gap": -0.91,
+      "parity_gap": -0.78,
       "status": "Balanced"
-    },
-    {
-      "state": "Perak",
-      "region": "Northern",
-      "ev_count": 820,
-      "ev_share_pct": 0.79,
-      "bays": 97,
-      "charger_share_pct": 3.87,
-      "parity_gap": 3.08,
-      "status": "Surplus (Corridor)"
     },
     {
       "state": "Sarawak",
       "region": "Borneo",
-      "ev_count": 817,
-      "ev_share_pct": 0.79,
-      "bays": 61,
-      "charger_share_pct": 2.44,
-      "parity_gap": 1.65,
+      "ev_count": 1128,
+      "ev_share_pct": 0.78,
+      "bays": 77,
+      "charger_share_pct": 2.65,
+      "parity_gap": 1.87,
+      "status": "Surplus (Corridor)"
+    },
+    {
+      "state": "Perak",
+      "region": "Northern",
+      "ev_count": 1034,
+      "ev_share_pct": 0.71,
+      "bays": 123,
+      "charger_share_pct": 4.23,
+      "parity_gap": 3.52,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Melaka",
       "region": "Southern",
-      "ev_count": 650,
-      "ev_share_pct": 0.63,
-      "bays": 59,
-      "charger_share_pct": 2.36,
-      "parity_gap": 1.73,
+      "ev_count": 808,
+      "ev_share_pct": 0.56,
+      "bays": 63,
+      "charger_share_pct": 2.16,
+      "parity_gap": 1.6,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Kedah",
       "region": "Northern",
-      "ev_count": 523,
-      "ev_share_pct": 0.51,
-      "bays": 77,
-      "charger_share_pct": 3.08,
-      "parity_gap": 2.57,
+      "ev_count": 674,
+      "ev_share_pct": 0.46,
+      "bays": 83,
+      "charger_share_pct": 2.85,
+      "parity_gap": 2.39,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Pahang",
       "region": "East Coast",
-      "ev_count": 463,
-      "ev_share_pct": 0.45,
-      "bays": 139,
-      "charger_share_pct": 5.55,
-      "parity_gap": 5.1,
+      "ev_count": 614,
+      "ev_share_pct": 0.42,
+      "bays": 199,
+      "charger_share_pct": 6.84,
+      "parity_gap": 6.42,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Negeri Sembilan",
       "region": "Southern",
-      "ev_count": 367,
-      "ev_share_pct": 0.35,
-      "bays": 32,
-      "charger_share_pct": 1.28,
-      "parity_gap": 0.93,
+      "ev_count": 493,
+      "ev_share_pct": 0.34,
+      "bays": 42,
+      "charger_share_pct": 1.44,
+      "parity_gap": 1.1,
       "status": "Balanced"
     },
     {
       "state": "Kelantan",
       "region": "East Coast",
-      "ev_count": 194,
-      "ev_share_pct": 0.19,
+      "ev_count": 284,
+      "ev_share_pct": 0.2,
       "bays": 36,
-      "charger_share_pct": 1.44,
-      "parity_gap": 1.25,
+      "charger_share_pct": 1.24,
+      "parity_gap": 1.04,
       "status": "Balanced"
     },
     {
       "state": "Terengganu",
       "region": "East Coast",
-      "ev_count": 109,
+      "ev_count": 166,
       "ev_share_pct": 0.11,
-      "bays": 47,
-      "charger_share_pct": 1.88,
-      "parity_gap": 1.77,
+      "bays": 51,
+      "charger_share_pct": 1.75,
+      "parity_gap": 1.64,
       "status": "Surplus (Corridor)"
     },
     {
       "state": "Perlis",
       "region": "Northern",
-      "ev_count": 57,
-      "ev_share_pct": 0.06,
+      "ev_count": 75,
+      "ev_share_pct": 0.05,
       "bays": 6,
-      "charger_share_pct": 0.24,
-      "parity_gap": 0.18,
+      "charger_share_pct": 0.21,
+      "parity_gap": 0.16,
       "status": "Balanced"
     },
     {
@@ -3558,30 +3810,30 @@
       "ev_count": 0,
       "ev_share_pct": 0.0,
       "bays": 12,
-      "charger_share_pct": 0.48,
-      "parity_gap": 0.48,
+      "charger_share_pct": 0.41,
+      "parity_gap": 0.41,
       "status": "Balanced"
     }
   ],
   "charging_infra": {
-    "total_stations": 818,
-    "total_bays": 2504,
-    "total_ac": 2464,
-    "total_dc": 0,
+    "total_stations": 939,
+    "total_bays": 2910,
+    "total_ac": 1571,
+    "total_dc": 1297,
     "corridors": [
       {
         "corridor": "PLUS North-South Expressway",
         "stations": 12,
-        "bays": 30,
-        "ac": 30,
-        "dc": 0
+        "bays": 32,
+        "ac": 3,
+        "dc": 29
       },
       {
         "corridor": "East Coast Expressway (LPT)",
         "stations": 11,
-        "bays": 21,
-        "ac": 20,
-        "dc": 0
+        "bays": 26,
+        "ac": 8,
+        "dc": 18
       },
       {
         "corridor": "Pan Borneo Highway",
@@ -3592,261 +3844,65 @@
       },
       {
         "corridor": "Other Highway / R&R",
-        "stations": 46,
-        "bays": 118,
-        "ac": 117,
-        "dc": 0
+        "stations": 51,
+        "bays": 126,
+        "ac": 27,
+        "dc": 97
       },
       {
         "corridor": "Urban & Destination",
-        "stations": 749,
-        "bays": 2335,
-        "ac": 2297,
-        "dc": 0
+        "stations": 865,
+        "bays": 2726,
+        "ac": 1533,
+        "dc": 1153
       }
     ],
     "state_chargers": {
       "Johor": {
-        "stations": 37,
-        "bays": 181,
-        "ac": 173,
-        "dc": 0,
+        "stations": 38,
+        "bays": 183,
+        "ac": 39,
+        "dc": 136,
         "top_cpos": [
           {
             "name": "Independent / Other",
-            "count": 20
-          },
-          {
-            "name": "chargEV",
-            "count": 4
+            "count": 22
           },
           {
             "name": "DC Hand",
             "count": 4
           },
           {
-            "name": "Shell Recharge",
-            "count": 3
-          }
-        ]
-      },
-      "Selangor": {
-        "stations": 84,
-        "bays": 276,
-        "ac": 265,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 69
+            "name": "chargEV",
+            "count": 4
           },
           {
             "name": "Gentari",
-            "count": 5
-          },
-          {
-            "name": "DC Hand",
-            "count": 5
-          },
-          {
-            "name": "chargEV",
             "count": 3
-          }
-        ]
-      },
-      "Melaka": {
-        "stations": 19,
-        "bays": 59,
-        "ac": 57,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 13
-          },
-          {
-            "name": "JomCharge",
-            "count": 2
-          },
-          {
-            "name": "DC Hand",
-            "count": 2
-          },
-          {
-            "name": "chargEV",
-            "count": 1
-          }
-        ]
-      },
-      "Perak": {
-        "stations": 38,
-        "bays": 97,
-        "ac": 92,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 29
-          },
-          {
-            "name": "DC Hand",
-            "count": 4
-          },
-          {
-            "name": "Shell Recharge",
-            "count": 2
-          },
-          {
-            "name": "JomCharge",
-            "count": 2
-          }
-        ]
-      },
-      "Terengganu": {
-        "stations": 19,
-        "bays": 47,
-        "ac": 47,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 16
-          },
-          {
-            "name": "Shell Recharge",
-            "count": 3
-          }
-        ]
-      },
-      "Pahang": {
-        "stations": 52,
-        "bays": 139,
-        "ac": 137,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 43
-          },
-          {
-            "name": "chargEV",
-            "count": 3
-          },
-          {
-            "name": "Shell Recharge",
-            "count": 2
-          },
-          {
-            "name": "ParkEasy",
-            "count": 1
           }
         ]
       },
       "Kedah": {
-        "stations": 31,
-        "bays": 77,
-        "ac": 74,
-        "dc": 0,
+        "stations": 34,
+        "bays": 83,
+        "ac": 21,
+        "dc": 59,
         "top_cpos": [
           {
             "name": "Independent / Other",
-            "count": 29
+            "count": 32
           },
           {
             "name": "DC Hand",
             "count": 2
-          }
-        ]
-      },
-      "Penang": {
-        "stations": 20,
-        "bays": 45,
-        "ac": 43,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 15
-          },
-          {
-            "name": "DC Hand",
-            "count": 5
-          }
-        ]
-      },
-      "Negeri Sembilan": {
-        "stations": 13,
-        "bays": 32,
-        "ac": 32,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Gentari",
-            "count": 6
-          },
-          {
-            "name": "Independent / Other",
-            "count": 4
-          },
-          {
-            "name": "Shell Recharge",
-            "count": 2
-          },
-          {
-            "name": "JomCharge",
-            "count": 1
-          }
-        ]
-      },
-      "Kuala Lumpur": {
-        "stations": 40,
-        "bays": 170,
-        "ac": 163,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 24
-          },
-          {
-            "name": "DC Hand",
-            "count": 7
-          },
-          {
-            "name": "Gentari",
-            "count": 4
-          },
-          {
-            "name": "Shell Recharge",
-            "count": 3
-          }
-        ]
-      },
-      "Sarawak": {
-        "stations": 26,
-        "bays": 61,
-        "ac": 61,
-        "dc": 0,
-        "top_cpos": [
-          {
-            "name": "Independent / Other",
-            "count": 21
-          },
-          {
-            "name": "Gentari",
-            "count": 4
-          },
-          {
-            "name": "chargEV",
-            "count": 1
           }
         ]
       },
       "Kelantan": {
         "stations": 13,
         "bays": 36,
-        "ac": 36,
-        "dc": 0,
+        "ac": 6,
+        "dc": 30,
         "top_cpos": [
           {
             "name": "Independent / Other",
@@ -3866,11 +3922,167 @@
           }
         ]
       },
+      "Kuala Lumpur": {
+        "stations": 46,
+        "bays": 203,
+        "ac": 149,
+        "dc": 47,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 28
+          },
+          {
+            "name": "DC Hand",
+            "count": 7
+          },
+          {
+            "name": "Gentari",
+            "count": 4
+          },
+          {
+            "name": "Shell Recharge",
+            "count": 3
+          }
+        ]
+      },
+      "Melaka": {
+        "stations": 21,
+        "bays": 63,
+        "ac": 14,
+        "dc": 47,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 14
+          },
+          {
+            "name": "DC Hand",
+            "count": 2
+          },
+          {
+            "name": "JomCharge",
+            "count": 2
+          },
+          {
+            "name": "Gentari",
+            "count": 1
+          }
+        ]
+      },
+      "Negeri Sembilan": {
+        "stations": 18,
+        "bays": 42,
+        "ac": 8,
+        "dc": 32,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 8
+          },
+          {
+            "name": "Gentari",
+            "count": 7
+          },
+          {
+            "name": "Shell Recharge",
+            "count": 2
+          },
+          {
+            "name": "JomCharge",
+            "count": 1
+          }
+        ]
+      },
+      "Pahang": {
+        "stations": 78,
+        "bays": 199,
+        "ac": 82,
+        "dc": 115,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 53
+          },
+          {
+            "name": "Gentari",
+            "count": 7
+          },
+          {
+            "name": "DC Hand",
+            "count": 5
+          },
+          {
+            "name": "chargEV",
+            "count": 5
+          }
+        ]
+      },
+      "Penang": {
+        "stations": 32,
+        "bays": 105,
+        "ac": 48,
+        "dc": 55,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 20
+          },
+          {
+            "name": "DC Hand",
+            "count": 7
+          },
+          {
+            "name": "Tesla Supercharger",
+            "count": 3
+          },
+          {
+            "name": "JomCharge",
+            "count": 1
+          }
+        ]
+      },
+      "Perak": {
+        "stations": 47,
+        "bays": 123,
+        "ac": 24,
+        "dc": 94,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 37
+          },
+          {
+            "name": "DC Hand",
+            "count": 4
+          },
+          {
+            "name": "JomCharge",
+            "count": 3
+          },
+          {
+            "name": "Shell Recharge",
+            "count": 2
+          }
+        ]
+      },
+      "Perlis": {
+        "stations": 2,
+        "bays": 6,
+        "ac": 0,
+        "dc": 6,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 2
+          }
+        ]
+      },
       "Putrajaya": {
         "stations": 3,
         "bays": 12,
-        "ac": 12,
-        "dc": 0,
+        "ac": 4,
+        "dc": 8,
         "top_cpos": [
           {
             "name": "DC Hand",
@@ -3882,15 +4094,71 @@
           }
         ]
       },
-      "Perlis": {
-        "stations": 2,
-        "bays": 6,
-        "ac": 6,
-        "dc": 0,
+      "Sarawak": {
+        "stations": 32,
+        "bays": 77,
+        "ac": 43,
+        "dc": 34,
         "top_cpos": [
           {
             "name": "Independent / Other",
-            "count": 2
+            "count": 25
+          },
+          {
+            "name": "Gentari",
+            "count": 4
+          },
+          {
+            "name": "DC Hand",
+            "count": 1
+          },
+          {
+            "name": "JomCharge",
+            "count": 1
+          }
+        ]
+      },
+      "Selangor": {
+        "stations": 104,
+        "bays": 360,
+        "ac": 168,
+        "dc": 181,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 75
+          },
+          {
+            "name": "Tesla Supercharger",
+            "count": 9
+          },
+          {
+            "name": "DC Hand",
+            "count": 6
+          },
+          {
+            "name": "Gentari",
+            "count": 5
+          }
+        ]
+      },
+      "Terengganu": {
+        "stations": 22,
+        "bays": 51,
+        "ac": 10,
+        "dc": 41,
+        "top_cpos": [
+          {
+            "name": "Independent / Other",
+            "count": 16
+          },
+          {
+            "name": "Gentari",
+            "count": 3
+          },
+          {
+            "name": "Shell Recharge",
+            "count": 3
           }
         ]
       }
@@ -3898,391 +4166,391 @@
     "top_cpos": [
       {
         "name": "Independent / Other",
-        "count": 711
+        "count": 774
       },
       {
         "name": "DC Hand",
-        "count": 37
+        "count": 45
       },
       {
         "name": "Gentari",
-        "count": 27
+        "count": 37
       },
       {
-        "name": "Shell Recharge",
-        "count": 16
-      },
-      {
-        "name": "chargEV",
-        "count": 13
+        "name": "Tesla Supercharger",
+        "count": 24
       },
       {
         "name": "JomCharge",
-        "count": 9
+        "count": 21
+      },
+      {
+        "name": "chargEV",
+        "count": 18
       }
     ],
     "netr_target": 10000,
-    "netr_progress": 25.0
+    "netr_progress": 29.1
   },
   "state_table": [
     {
       "state": "Corporate Fleet",
       "region": "Other",
-      "bev_registrations": 77252,
-      "hybrid_registrations": 84589,
-      "total_electrified": 161841,
+      "bev_registrations": 112295,
+      "hybrid_registrations": 116340,
+      "total_electrified": 228635,
       "charging_bays": 0,
       "charging_stations": 0,
       "ac_bays": 0,
       "dc_bays": 0,
-      "ev_charger_ratio": 77252,
-      "ev_share_pct": 74.63,
+      "ev_charger_ratio": 112295,
+      "ev_share_pct": 77.47,
       "charger_share_pct": 0.0,
-      "parity_gap": -74.63,
+      "parity_gap": -77.47,
       "parity_status": "Deficit (Underserved)",
-      "growth_rate": -50.7,
+      "growth_rate": 49.7,
       "yearly_bev": {
         "2022": 1574,
         "2023": 8255,
         "2024": 15351,
         "2025": 34884,
-        "2026": 17188
+        "2026": 52231
       }
     },
     {
       "state": "Kuala Lumpur",
       "region": "Klang Valley",
-      "bev_registrations": 12671,
-      "hybrid_registrations": 10567,
-      "total_electrified": 23238,
-      "charging_bays": 170,
-      "charging_stations": 40,
-      "ac_bays": 163,
-      "dc_bays": 0,
-      "ev_charger_ratio": 74.5,
-      "ev_share_pct": 12.24,
-      "charger_share_pct": 6.79,
-      "parity_gap": -5.45,
+      "bev_registrations": 15277,
+      "hybrid_registrations": 12735,
+      "total_electrified": 28012,
+      "charging_bays": 203,
+      "charging_stations": 46,
+      "ac_bays": 149,
+      "dc_bays": 47,
+      "ev_charger_ratio": 75.3,
+      "ev_share_pct": 10.54,
+      "charger_share_pct": 6.98,
+      "parity_gap": -3.56,
       "parity_status": "Deficit (Underserved)",
-      "growth_rate": -70.7,
+      "growth_rate": -13.7,
       "yearly_bev": {
         "2022": 892,
         "2023": 2793,
-        "2024": 3073,
+        "2024": 3074,
         "2025": 4572,
-        "2026": 1341
+        "2026": 3946
       }
     },
     {
       "state": "Selangor",
       "region": "Klang Valley",
-      "bev_registrations": 4296,
-      "hybrid_registrations": 2784,
-      "total_electrified": 7080,
-      "charging_bays": 276,
-      "charging_stations": 84,
-      "ac_bays": 265,
-      "dc_bays": 0,
-      "ev_charger_ratio": 15.6,
-      "ev_share_pct": 4.15,
-      "charger_share_pct": 11.02,
-      "parity_gap": 6.87,
+      "bev_registrations": 5331,
+      "hybrid_registrations": 3730,
+      "total_electrified": 9061,
+      "charging_bays": 360,
+      "charging_stations": 104,
+      "ac_bays": 168,
+      "dc_bays": 181,
+      "ev_charger_ratio": 14.8,
+      "ev_share_pct": 3.68,
+      "charger_share_pct": 12.37,
+      "parity_gap": 8.69,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -66.7,
+      "growth_rate": -4.3,
       "yearly_bev": {
         "2022": 216,
         "2023": 740,
         "2024": 1132,
         "2025": 1657,
-        "2026": 551
+        "2026": 1586
       }
     },
     {
       "state": "Johor",
       "region": "Southern",
-      "bev_registrations": 2286,
-      "hybrid_registrations": 2671,
-      "total_electrified": 4957,
-      "charging_bays": 181,
-      "charging_stations": 37,
-      "ac_bays": 173,
-      "dc_bays": 0,
-      "ev_charger_ratio": 12.6,
-      "ev_share_pct": 2.21,
-      "charger_share_pct": 7.23,
-      "parity_gap": 5.02,
+      "bev_registrations": 3113,
+      "hybrid_registrations": 3544,
+      "total_electrified": 6657,
+      "charging_bays": 183,
+      "charging_stations": 38,
+      "ac_bays": 39,
+      "dc_bays": 136,
+      "ev_charger_ratio": 17.0,
+      "ev_share_pct": 2.15,
+      "charger_share_pct": 6.29,
+      "parity_gap": 4.14,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -62.4,
+      "growth_rate": 21.9,
       "yearly_bev": {
         "2022": 97,
         "2023": 313,
         "2024": 528,
         "2025": 980,
-        "2026": 368
+        "2026": 1195
       }
     },
     {
       "state": "Penang",
       "region": "Northern",
-      "bev_registrations": 2043,
-      "hybrid_registrations": 1594,
-      "total_electrified": 3637,
-      "charging_bays": 45,
-      "charging_stations": 20,
-      "ac_bays": 43,
-      "dc_bays": 0,
-      "ev_charger_ratio": 45.4,
-      "ev_share_pct": 1.97,
-      "charger_share_pct": 1.8,
-      "parity_gap": -0.17,
-      "parity_status": "Balanced",
-      "growth_rate": -60.5,
+      "bev_registrations": 2512,
+      "hybrid_registrations": 1968,
+      "total_electrified": 4480,
+      "charging_bays": 105,
+      "charging_stations": 32,
+      "ac_bays": 48,
+      "dc_bays": 55,
+      "ev_charger_ratio": 23.9,
+      "ev_share_pct": 1.73,
+      "charger_share_pct": 3.61,
+      "parity_gap": 1.88,
+      "parity_status": "Surplus (Corridor)",
+      "growth_rate": 5.0,
       "yearly_bev": {
         "2022": 144,
         "2023": 446,
         "2024": 454,
         "2025": 716,
-        "2026": 283
-      }
-    },
-    {
-      "state": "Sabah",
-      "region": "Borneo",
-      "bev_registrations": 944,
-      "hybrid_registrations": 618,
-      "total_electrified": 1562,
-      "charging_bays": 0,
-      "charging_stations": 0,
-      "ac_bays": 0,
-      "dc_bays": 0,
-      "ev_charger_ratio": 944,
-      "ev_share_pct": 0.91,
-      "charger_share_pct": 0.0,
-      "parity_gap": -0.91,
-      "parity_status": "Balanced",
-      "growth_rate": -82.8,
-      "yearly_bev": {
-        "2022": 42,
-        "2023": 142,
-        "2024": 284,
-        "2025": 406,
-        "2026": 70
-      }
-    },
-    {
-      "state": "Perak",
-      "region": "Northern",
-      "bev_registrations": 820,
-      "hybrid_registrations": 653,
-      "total_electrified": 1473,
-      "charging_bays": 97,
-      "charging_stations": 38,
-      "ac_bays": 92,
-      "dc_bays": 0,
-      "ev_charger_ratio": 8.5,
-      "ev_share_pct": 0.79,
-      "charger_share_pct": 3.87,
-      "parity_gap": 3.08,
-      "parity_status": "Surplus (Corridor)",
-      "growth_rate": -56.3,
-      "yearly_bev": {
-        "2022": 61,
-        "2023": 192,
-        "2024": 189,
-        "2025": 263,
-        "2026": 115
+        "2026": 752
       }
     },
     {
       "state": "Sarawak",
       "region": "Borneo",
-      "bev_registrations": 817,
-      "hybrid_registrations": 623,
-      "total_electrified": 1440,
-      "charging_bays": 61,
-      "charging_stations": 26,
-      "ac_bays": 61,
-      "dc_bays": 0,
-      "ev_charger_ratio": 13.4,
-      "ev_share_pct": 0.79,
-      "charger_share_pct": 2.44,
-      "parity_gap": 1.65,
+      "bev_registrations": 1128,
+      "hybrid_registrations": 810,
+      "total_electrified": 1938,
+      "charging_bays": 77,
+      "charging_stations": 32,
+      "ac_bays": 43,
+      "dc_bays": 34,
+      "ev_charger_ratio": 14.6,
+      "ev_share_pct": 0.78,
+      "charger_share_pct": 2.65,
+      "parity_gap": 1.87,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -49.7,
+      "growth_rate": 56.1,
       "yearly_bev": {
         "2022": 40,
         "2023": 154,
         "2024": 181,
         "2025": 294,
-        "2026": 148
+        "2026": 459
+      }
+    },
+    {
+      "state": "Sabah",
+      "region": "Borneo",
+      "bev_registrations": 1133,
+      "hybrid_registrations": 800,
+      "total_electrified": 1933,
+      "charging_bays": 0,
+      "charging_stations": 0,
+      "ac_bays": 0,
+      "dc_bays": 0,
+      "ev_charger_ratio": 1133,
+      "ev_share_pct": 0.78,
+      "charger_share_pct": 0.0,
+      "parity_gap": -0.78,
+      "parity_status": "Balanced",
+      "growth_rate": -36.2,
+      "yearly_bev": {
+        "2022": 42,
+        "2023": 142,
+        "2024": 284,
+        "2025": 406,
+        "2026": 259
+      }
+    },
+    {
+      "state": "Perak",
+      "region": "Northern",
+      "bev_registrations": 1034,
+      "hybrid_registrations": 865,
+      "total_electrified": 1899,
+      "charging_bays": 123,
+      "charging_stations": 47,
+      "ac_bays": 24,
+      "dc_bays": 94,
+      "ev_charger_ratio": 8.4,
+      "ev_share_pct": 0.71,
+      "charger_share_pct": 4.23,
+      "parity_gap": 3.52,
+      "parity_status": "Surplus (Corridor)",
+      "growth_rate": 25.1,
+      "yearly_bev": {
+        "2022": 61,
+        "2023": 192,
+        "2024": 189,
+        "2025": 263,
+        "2026": 329
       }
     },
     {
       "state": "Melaka",
       "region": "Southern",
-      "bev_registrations": 650,
-      "hybrid_registrations": 682,
-      "total_electrified": 1332,
-      "charging_bays": 59,
-      "charging_stations": 19,
-      "ac_bays": 57,
-      "dc_bays": 0,
-      "ev_charger_ratio": 11.0,
-      "ev_share_pct": 0.63,
-      "charger_share_pct": 2.36,
-      "parity_gap": 1.73,
+      "bev_registrations": 808,
+      "hybrid_registrations": 869,
+      "total_electrified": 1677,
+      "charging_bays": 63,
+      "charging_stations": 21,
+      "ac_bays": 14,
+      "dc_bays": 47,
+      "ev_charger_ratio": 12.8,
+      "ev_share_pct": 0.56,
+      "charger_share_pct": 2.16,
+      "parity_gap": 1.6,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -57.5,
+      "growth_rate": -0.4,
       "yearly_bev": {
-        "2022": 28,
+        "2022": 29,
         "2023": 65,
         "2024": 165,
         "2025": 275,
-        "2026": 117
+        "2026": 274
       }
     },
     {
       "state": "Kedah",
       "region": "Northern",
-      "bev_registrations": 523,
-      "hybrid_registrations": 486,
-      "total_electrified": 1009,
-      "charging_bays": 77,
-      "charging_stations": 31,
-      "ac_bays": 74,
-      "dc_bays": 0,
-      "ev_charger_ratio": 6.8,
-      "ev_share_pct": 0.51,
-      "charger_share_pct": 3.08,
-      "parity_gap": 2.57,
+      "bev_registrations": 674,
+      "hybrid_registrations": 651,
+      "total_electrified": 1325,
+      "charging_bays": 83,
+      "charging_stations": 34,
+      "ac_bays": 21,
+      "dc_bays": 59,
+      "ev_charger_ratio": 8.1,
+      "ev_share_pct": 0.46,
+      "charger_share_pct": 2.85,
+      "parity_gap": 2.39,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -68.2,
+      "growth_rate": 7.0,
       "yearly_bev": {
         "2022": 5,
         "2023": 99,
         "2024": 154,
         "2025": 201,
-        "2026": 64
+        "2026": 215
       }
     },
     {
       "state": "Pahang",
       "region": "East Coast",
-      "bev_registrations": 463,
-      "hybrid_registrations": 394,
-      "total_electrified": 857,
-      "charging_bays": 139,
-      "charging_stations": 52,
-      "ac_bays": 137,
-      "dc_bays": 0,
-      "ev_charger_ratio": 3.3,
-      "ev_share_pct": 0.45,
-      "charger_share_pct": 5.55,
-      "parity_gap": 5.1,
+      "bev_registrations": 614,
+      "hybrid_registrations": 553,
+      "total_electrified": 1167,
+      "charging_bays": 199,
+      "charging_stations": 78,
+      "ac_bays": 82,
+      "dc_bays": 115,
+      "ev_charger_ratio": 3.1,
+      "ev_share_pct": 0.42,
+      "charger_share_pct": 6.84,
+      "parity_gap": 6.42,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -59.4,
+      "growth_rate": -1.5,
       "yearly_bev": {
         "2022": 5,
         "2023": 22,
         "2024": 69,
         "2025": 261,
-        "2026": 106
+        "2026": 257
       }
     },
     {
       "state": "Negeri Sembilan",
       "region": "Southern",
-      "bev_registrations": 367,
-      "hybrid_registrations": 382,
-      "total_electrified": 749,
-      "charging_bays": 32,
-      "charging_stations": 13,
-      "ac_bays": 32,
-      "dc_bays": 0,
-      "ev_charger_ratio": 11.5,
-      "ev_share_pct": 0.35,
-      "charger_share_pct": 1.28,
-      "parity_gap": 0.93,
+      "bev_registrations": 493,
+      "hybrid_registrations": 517,
+      "total_electrified": 1010,
+      "charging_bays": 42,
+      "charging_stations": 18,
+      "ac_bays": 8,
+      "dc_bays": 32,
+      "ev_charger_ratio": 11.7,
+      "ev_share_pct": 0.34,
+      "charger_share_pct": 1.44,
+      "parity_gap": 1.1,
       "parity_status": "Balanced",
-      "growth_rate": -64.3,
+      "growth_rate": 33.3,
       "yearly_bev": {
         "2022": 12,
         "2023": 52,
         "2024": 128,
         "2025": 129,
-        "2026": 46
+        "2026": 172
       }
     },
     {
       "state": "Kelantan",
       "region": "East Coast",
-      "bev_registrations": 194,
-      "hybrid_registrations": 295,
-      "total_electrified": 489,
+      "bev_registrations": 284,
+      "hybrid_registrations": 398,
+      "total_electrified": 682,
       "charging_bays": 36,
       "charging_stations": 13,
-      "ac_bays": 36,
-      "dc_bays": 0,
-      "ev_charger_ratio": 5.4,
-      "ev_share_pct": 0.19,
-      "charger_share_pct": 1.44,
-      "parity_gap": 1.25,
+      "ac_bays": 6,
+      "dc_bays": 30,
+      "ev_charger_ratio": 7.9,
+      "ev_share_pct": 0.2,
+      "charger_share_pct": 1.24,
+      "parity_gap": 1.04,
       "parity_status": "Balanced",
-      "growth_rate": -40.7,
+      "growth_rate": 58.2,
       "yearly_bev": {
         "2022": 3,
         "2023": 8,
         "2024": 38,
         "2025": 91,
-        "2026": 54
+        "2026": 144
       }
     },
     {
       "state": "Terengganu",
       "region": "East Coast",
-      "bev_registrations": 109,
-      "hybrid_registrations": 233,
-      "total_electrified": 342,
-      "charging_bays": 47,
-      "charging_stations": 19,
-      "ac_bays": 47,
-      "dc_bays": 0,
-      "ev_charger_ratio": 2.3,
+      "bev_registrations": 166,
+      "hybrid_registrations": 308,
+      "total_electrified": 474,
+      "charging_bays": 51,
+      "charging_stations": 22,
+      "ac_bays": 10,
+      "dc_bays": 41,
+      "ev_charger_ratio": 3.3,
       "ev_share_pct": 0.11,
-      "charger_share_pct": 1.88,
-      "parity_gap": 1.77,
+      "charger_share_pct": 1.75,
+      "parity_gap": 1.64,
       "parity_status": "Surplus (Corridor)",
-      "growth_rate": -55.2,
+      "growth_rate": 43.1,
       "yearly_bev": {
         "2022": 3,
         "2023": 6,
         "2024": 16,
         "2025": 58,
-        "2026": 26
+        "2026": 83
       }
     },
     {
       "state": "Perlis",
       "region": "Northern",
-      "bev_registrations": 57,
-      "hybrid_registrations": 85,
-      "total_electrified": 142,
+      "bev_registrations": 75,
+      "hybrid_registrations": 124,
+      "total_electrified": 199,
       "charging_bays": 6,
       "charging_stations": 2,
-      "ac_bays": 6,
-      "dc_bays": 0,
-      "ev_charger_ratio": 9.5,
-      "ev_share_pct": 0.06,
-      "charger_share_pct": 0.24,
-      "parity_gap": 0.18,
+      "ac_bays": 0,
+      "dc_bays": 6,
+      "ev_charger_ratio": 12.5,
+      "ev_share_pct": 0.05,
+      "charger_share_pct": 0.21,
+      "parity_gap": 0.16,
       "parity_status": "Balanced",
-      "growth_rate": -69.2,
+      "growth_rate": 0.0,
       "yearly_bev": {
         "2022": 0,
         "2023": 4,
         "2024": 19,
         "2025": 26,
-        "2026": 8
+        "2026": 26
       }
     },
     {
@@ -4317,12 +4585,12 @@
       "total_electrified": 0,
       "charging_bays": 12,
       "charging_stations": 3,
-      "ac_bays": 12,
-      "dc_bays": 0,
+      "ac_bays": 4,
+      "dc_bays": 8,
       "ev_charger_ratio": 0.0,
       "ev_share_pct": 0.0,
-      "charger_share_pct": 0.48,
-      "parity_gap": 0.48,
+      "charger_share_pct": 0.41,
+      "parity_gap": 0.41,
       "parity_status": "Balanced",
       "growth_rate": 0.0,
       "yearly_bev": {
@@ -4333,5 +4601,92 @@
         "2026": 0
       }
     }
-  ]
+  ],
+  "pipeline_health": {
+    "started_utc": "2026-12-30 01:20:29",
+    "force_refresh": true,
+    "datasets": {
+      "2022": {
+        "source": "upstream",
+        "rows": 744762,
+        "ev_rows": 3129,
+        "hybrid_rows": 15377,
+        "max_date": "2022-12-31",
+        "age_days": 1460,
+        "stale": false,
+        "stale_budget_days": null
+      },
+      "2023": {
+        "source": "upstream",
+        "rows": 832347,
+        "ev_rows": 13301,
+        "hybrid_rows": 22215,
+        "max_date": "2023-12-31",
+        "age_days": 1095,
+        "stale": false,
+        "stale_budget_days": null
+      },
+      "2024": {
+        "source": "upstream",
+        "rows": 856292,
+        "ev_rows": 21789,
+        "hybrid_rows": 24526,
+        "max_date": "2024-12-31",
+        "age_days": 729,
+        "stale": false,
+        "stale_budget_days": null
+      },
+      "2025": {
+        "source": "upstream",
+        "rows": 870327,
+        "ev_rows": 44813,
+        "hybrid_rows": 31190,
+        "max_date": "2025-12-31",
+        "age_days": 364,
+        "stale": false,
+        "stale_budget_days": null
+      },
+      "2026": {
+        "source": "upstream",
+        "rows": 788413,
+        "ev_rows": 61928,
+        "hybrid_rows": 50954,
+        "max_date": "2026-11-30",
+        "age_days": 30,
+        "stale": false,
+        "stale_budget_days": 120
+      },
+      "fuel_types": {
+        "source": "upstream",
+        "rows": 10945,
+        "ev_rows": 834,
+        "hybrid_rows": 435,
+        "max_date": "2026-11-01",
+        "age_days": 59,
+        "stale": false,
+        "stale_budget_days": 400
+      }
+    },
+    "charging": {
+      "source": "live_index",
+      "index_count": 939,
+      "from_cache": 0,
+      "from_remote": 939,
+      "download_failed": 0,
+      "removed_upstream": 0,
+      "total_connectors": 2868,
+      "classifier_audit": {
+        "current_type_ac": 1164,
+        "connector_dc_only": 779,
+        "connector_ac_only": 87,
+        "current_type_dc": 42,
+        "power_low": 9,
+        "unclassified_default_ac": 2,
+        "power_high": 1
+      },
+      "dc_share_pct": 45.2
+    },
+    "warnings": [],
+    "errors": []
+  }
 }
