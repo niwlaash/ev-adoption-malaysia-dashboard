@@ -38,7 +38,7 @@
         "ev_total": 61928,
         "hybrid_total": 50954,
         "ev_share_tiv": 7.85,
-        "yoy_growth": 68.8
+        "yoy_growth": 38.2
       }
     },
     "charging_bays": 2910,
@@ -48,7 +48,7 @@
     "ev_to_charger_ratio": 49.8,
     "netr_target": 10000,
     "netr_progress": 29.1,
-    "last_updated": "2026-12-30 01:33:15"
+    "last_updated": "2027-01-01 04:56:42"
   },
   "milestones": {
     "2022": "Budget 2022 Duty-Free CBU Exemption takes effect; EV registrations cross 3,000.",
@@ -4603,7 +4603,7 @@
     }
   ],
   "pipeline_health": {
-    "started_utc": "2026-12-30 01:30:57",
+    "started_utc": "2027-01-01 04:54:51",
     "force_refresh": true,
     "datasets": {
       "2022": {
@@ -4612,7 +4612,7 @@
         "ev_rows": 3129,
         "hybrid_rows": 15377,
         "max_date": "2022-12-31",
-        "age_days": 1460,
+        "age_days": 1462,
         "stale": false,
         "stale_budget_days": null
       },
@@ -4622,7 +4622,7 @@
         "ev_rows": 13301,
         "hybrid_rows": 22215,
         "max_date": "2023-12-31",
-        "age_days": 1095,
+        "age_days": 1097,
         "stale": false,
         "stale_budget_days": null
       },
@@ -4632,7 +4632,7 @@
         "ev_rows": 21789,
         "hybrid_rows": 24526,
         "max_date": "2024-12-31",
-        "age_days": 729,
+        "age_days": 731,
         "stale": false,
         "stale_budget_days": null
       },
@@ -4642,7 +4642,7 @@
         "ev_rows": 44813,
         "hybrid_rows": 31190,
         "max_date": "2025-12-31",
-        "age_days": 364,
+        "age_days": 366,
         "stale": false,
         "stale_budget_days": null
       },
@@ -4652,9 +4652,9 @@
         "ev_rows": 61928,
         "hybrid_rows": 50954,
         "max_date": "2026-11-30",
-        "age_days": 30,
+        "age_days": 32,
         "stale": false,
-        "stale_budget_days": 120
+        "stale_budget_days": null
       },
       "fuel_types": {
         "source": "upstream",
@@ -4662,7 +4662,7 @@
         "ev_rows": 834,
         "hybrid_rows": 435,
         "max_date": "2026-11-01",
-        "age_days": 59,
+        "age_days": 61,
         "stale": false,
         "stale_budget_days": 400
       }
@@ -4686,7 +4686,9 @@
       },
       "dc_share_pct": 45.2
     },
-    "warnings": [],
+    "warnings": [
+      "DATA_SOURCES does not cover the current year 2027 (configured: ['2022', '2023', '2024', '2025', '2026']). Add the new dataset so the dashboard keeps moving."
+    ],
     "errors": []
   }
 }
